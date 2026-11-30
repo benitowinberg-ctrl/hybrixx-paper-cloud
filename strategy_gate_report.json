@@ -1,11 +1,12 @@
 {
   "mode": "RESEARCH_ONLY_NO_ORDERS",
-  "source_generated_utc": "2026-11-29T12:12:33.635240+00:00",
+  "source_generated_utc": "2026-11-30T14:00:18.993468+00:00",
   "assets": {
     "BTC": {
       "decision": "NO_TRADE",
       "reasons": [
-        "NONPOSITIVE_NET_RETURN"
+        "NONPOSITIVE_NET_RETURN",
+        "INSUFFICIENT_BENCHMARK_EDGE"
       ],
       "selected_strategy": "ma_4_12",
       "note": "Research screening only, never an automatic trading authorization."
@@ -13,7 +14,8 @@
     "ETH": {
       "decision": "NO_TRADE",
       "reasons": [
-        "NONPOSITIVE_NET_RETURN"
+        "NONPOSITIVE_NET_RETURN",
+        "INSUFFICIENT_BENCHMARK_EDGE"
       ],
       "selected_strategy": "ma_4_12",
       "note": "Research screening only, never an automatic trading authorization."
@@ -22,6 +24,7 @@
       "decision": "NO_TRADE",
       "reasons": [
         "NONPOSITIVE_NET_RETURN",
+        "EXCESSIVE_DRAWDOWN",
         "INSUFFICIENT_BENCHMARK_EDGE"
       ],
       "selected_strategy": "ma_12_48",
@@ -30,7 +33,8 @@
     "SOL": {
       "decision": "NO_TRADE",
       "reasons": [
-        "NONPOSITIVE_NET_RETURN"
+        "NONPOSITIVE_NET_RETURN",
+        "INSUFFICIENT_BENCHMARK_EDGE"
       ],
       "selected_strategy": "ma_12_48",
       "note": "Research screening only, never an automatic trading authorization."
@@ -39,10 +43,9 @@
       "decision": "NO_TRADE",
       "reasons": [
         "NONPOSITIVE_NET_RETURN",
-        "EXCESSIVE_DRAWDOWN",
         "INSUFFICIENT_BENCHMARK_EDGE"
       ],
-      "selected_strategy": "ma_4_12",
+      "selected_strategy": "ma_12_48",
       "note": "Research screening only, never an automatic trading authorization."
     },
     "DOGE": {
@@ -58,7 +61,8 @@
       "decision": "NO_TRADE",
       "reasons": [
         "NONPOSITIVE_NET_RETURN",
-        "EXCESSIVE_DRAWDOWN"
+        "EXCESSIVE_DRAWDOWN",
+        "INSUFFICIENT_BENCHMARK_EDGE"
       ],
       "selected_strategy": "ma_12_48",
       "note": "Research screening only, never an automatic trading authorization."
@@ -82,7 +86,8 @@
     "AVAX": {
       "decision": "NO_TRADE",
       "reasons": [
-        "NONPOSITIVE_NET_RETURN"
+        "NONPOSITIVE_NET_RETURN",
+        "INSUFFICIENT_BENCHMARK_EDGE"
       ],
       "selected_strategy": "ma_4_12",
       "note": "Research screening only, never an automatic trading authorization."
