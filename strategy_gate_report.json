@@ -1,6 +1,6 @@
 {
   "mode": "RESEARCH_ONLY_NO_ORDERS",
-  "source_generated_utc": "2026-11-30T14:00:18.993468+00:00",
+  "source_generated_utc": "2026-12-01T21:35:26.549867+00:00",
   "assets": {
     "BTC": {
       "decision": "NO_TRADE",
@@ -34,6 +34,7 @@
       "decision": "NO_TRADE",
       "reasons": [
         "NONPOSITIVE_NET_RETURN",
+        "EXCESSIVE_DRAWDOWN",
         "INSUFFICIENT_BENCHMARK_EDGE"
       ],
       "selected_strategy": "ma_12_48",
@@ -51,7 +52,6 @@
     "DOGE": {
       "decision": "NO_TRADE",
       "reasons": [
-        "NONPOSITIVE_NET_RETURN",
         "INSUFFICIENT_BENCHMARK_EDGE"
       ],
       "selected_strategy": "ma_12_48",
@@ -60,7 +60,6 @@
     "DOT": {
       "decision": "NO_TRADE",
       "reasons": [
-        "NONPOSITIVE_NET_RETURN",
         "EXCESSIVE_DRAWDOWN",
         "INSUFFICIENT_BENCHMARK_EDGE"
       ],
@@ -70,6 +69,7 @@
     "LINK": {
       "decision": "NO_TRADE",
       "reasons": [
+        "NONPOSITIVE_NET_RETURN",
         "INSUFFICIENT_BENCHMARK_EDGE"
       ],
       "selected_strategy": "ma_12_48",
