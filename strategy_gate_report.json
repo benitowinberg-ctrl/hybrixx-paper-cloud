@@ -1,6 +1,6 @@
 {
   "mode": "RESEARCH_ONLY_NO_ORDERS",
-  "source_generated_utc": "2026-12-01T21:35:26.549867+00:00",
+  "source_generated_utc": "2026-12-03T02:42:15.935564+00:00",
   "assets": {
     "BTC": {
       "decision": "NO_TRADE",
@@ -8,7 +8,7 @@
         "NONPOSITIVE_NET_RETURN",
         "INSUFFICIENT_BENCHMARK_EDGE"
       ],
-      "selected_strategy": "ma_4_12",
+      "selected_strategy": "ma_12_48",
       "note": "Research screening only, never an automatic trading authorization."
     },
     "ETH": {
@@ -34,7 +34,6 @@
       "decision": "NO_TRADE",
       "reasons": [
         "NONPOSITIVE_NET_RETURN",
-        "EXCESSIVE_DRAWDOWN",
         "INSUFFICIENT_BENCHMARK_EDGE"
       ],
       "selected_strategy": "ma_12_48",
@@ -52,6 +51,7 @@
     "DOGE": {
       "decision": "NO_TRADE",
       "reasons": [
+        "NONPOSITIVE_NET_RETURN",
         "INSUFFICIENT_BENCHMARK_EDGE"
       ],
       "selected_strategy": "ma_12_48",
@@ -60,7 +60,7 @@
     "DOT": {
       "decision": "NO_TRADE",
       "reasons": [
-        "EXCESSIVE_DRAWDOWN",
+        "NONPOSITIVE_NET_RETURN",
         "INSUFFICIENT_BENCHMARK_EDGE"
       ],
       "selected_strategy": "ma_12_48",
@@ -78,6 +78,7 @@
     "LTC": {
       "decision": "NO_TRADE",
       "reasons": [
+        "NONPOSITIVE_NET_RETURN",
         "INSUFFICIENT_BENCHMARK_EDGE"
       ],
       "selected_strategy": "ma_12_48",
@@ -89,7 +90,7 @@
         "NONPOSITIVE_NET_RETURN",
         "INSUFFICIENT_BENCHMARK_EDGE"
       ],
-      "selected_strategy": "ma_4_12",
+      "selected_strategy": "ma_12_48",
       "note": "Research screening only, never an automatic trading authorization."
     }
   },
