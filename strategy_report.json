@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-03T02:42:15.935564+00:00",
+  "generated_utc": "2026-12-04T04:34:48.639752+00:00",
   "mode": "RESEARCH_ONLY_NO_ORDERS",
   "interval_minutes": 60,
   "assets": {
@@ -12,52 +12,52 @@
         {
           "strategy": "ma_12_48",
           "training": {
-            "return_pct": -7.248,
-            "max_drawdown_pct": 10.892,
-            "trades": 8,
-            "ending_eur": 463.76
+            "return_pct": -2.552,
+            "max_drawdown_pct": 5.716,
+            "trades": 6,
+            "ending_eur": 487.24
           },
-          "training_score": -12.694
+          "training_score": -5.41
         },
         {
           "strategy": "ma_4_12",
           "training": {
-            "return_pct": -9.517,
-            "max_drawdown_pct": 9.517,
-            "trades": 32,
-            "ending_eur": 452.42
+            "return_pct": -8.742,
+            "max_drawdown_pct": 8.742,
+            "trades": 30,
+            "ending_eur": 456.29
           },
-          "training_score": -14.275
+          "training_score": -13.113
         },
         {
           "strategy": "momentum_24",
           "training": {
-            "return_pct": -16.005,
-            "max_drawdown_pct": 16.005,
-            "trades": 24,
-            "ending_eur": 419.97
+            "return_pct": -10.517,
+            "max_drawdown_pct": 10.517,
+            "trades": 22,
+            "ending_eur": 447.42
           },
-          "training_score": -24.008
+          "training_score": -15.775
         },
         {
           "strategy": "rsi_14",
           "training": {
-            "return_pct": -32.913,
-            "max_drawdown_pct": 32.677,
-            "trades": 86,
-            "ending_eur": 335.44
+            "return_pct": -33.422,
+            "max_drawdown_pct": 33.422,
+            "trades": 84,
+            "ending_eur": 332.89
           },
-          "training_score": -49.251
+          "training_score": -50.133
         }
       ],
       "selected_strategy": "ma_12_48",
       "out_of_sample": {
-        "return_pct": -6.225,
-        "max_drawdown_pct": 6.489,
-        "trades": 8,
-        "ending_eur": 468.88
+        "return_pct": -4.711,
+        "max_drawdown_pct": 5.747,
+        "trades": 6,
+        "ending_eur": 476.45
       },
-      "out_of_sample_buy_hold_pct": -2.527,
+      "out_of_sample_buy_hold_pct": -12.021,
       "warning": "Research only; short historical samples do not predict profits."
     },
     "ETH": {
@@ -66,6 +66,16 @@
       "test_candles": 217,
       "selection_basis": "training-only chronological 70/30 split",
       "strategies": [
+        {
+          "strategy": "ma_12_48",
+          "training": {
+            "return_pct": -5.46,
+            "max_drawdown_pct": 8.248,
+            "trades": 12,
+            "ending_eur": 472.7
+          },
+          "training_score": -9.584
+        },
         {
           "strategy": "ma_4_12",
           "training": {
@@ -77,44 +87,34 @@
           "training_score": -14.691
         },
         {
-          "strategy": "ma_12_48",
-          "training": {
-            "return_pct": -12.123,
-            "max_drawdown_pct": 14.925,
-            "trades": 14,
-            "ending_eur": 439.39
-          },
-          "training_score": -19.585
-        },
-        {
           "strategy": "momentum_24",
           "training": {
-            "return_pct": -21.125,
-            "max_drawdown_pct": 21.125,
-            "trades": 34,
-            "ending_eur": 394.37
+            "return_pct": -14.557,
+            "max_drawdown_pct": 14.557,
+            "trades": 32,
+            "ending_eur": 427.22
           },
-          "training_score": -31.688
+          "training_score": -21.835
         },
         {
           "strategy": "rsi_14",
           "training": {
-            "return_pct": -37.369,
-            "max_drawdown_pct": 37.801,
-            "trades": 78,
-            "ending_eur": 313.15
+            "return_pct": -37.385,
+            "max_drawdown_pct": 37.543,
+            "trades": 76,
+            "ending_eur": 313.08
           },
-          "training_score": -56.27
+          "training_score": -56.156
         }
       ],
-      "selected_strategy": "ma_4_12",
+      "selected_strategy": "ma_12_48",
       "out_of_sample": {
-        "return_pct": -2.242,
-        "max_drawdown_pct": 4.984,
-        "trades": 12,
-        "ending_eur": 488.79
+        "return_pct": -6.726,
+        "max_drawdown_pct": 8.357,
+        "trades": 6,
+        "ending_eur": 466.37
       },
-      "out_of_sample_buy_hold_pct": -2.207,
+      "out_of_sample_buy_hold_pct": -3.97,
       "warning": "Research only; short historical samples do not predict profits."
     },
     "XRP": {
@@ -126,52 +126,52 @@
         {
           "strategy": "ma_12_48",
           "training": {
-            "return_pct": -10.12,
-            "max_drawdown_pct": 12.842,
-            "trades": 10,
-            "ending_eur": 449.4
+            "return_pct": -6.93,
+            "max_drawdown_pct": 8.988,
+            "trades": 8,
+            "ending_eur": 465.35
           },
-          "training_score": -16.541
+          "training_score": -11.424
         },
         {
           "strategy": "momentum_24",
           "training": {
-            "return_pct": -13.892,
-            "max_drawdown_pct": 15.414,
-            "trades": 26,
-            "ending_eur": 430.54
+            "return_pct": -10.143,
+            "max_drawdown_pct": 10.143,
+            "trades": 24,
+            "ending_eur": 449.29
           },
-          "training_score": -21.599
+          "training_score": -15.215
         },
         {
           "strategy": "ma_4_12",
           "training": {
-            "return_pct": -21.045,
-            "max_drawdown_pct": 21.489,
-            "trades": 34,
-            "ending_eur": 394.78
+            "return_pct": -20.667,
+            "max_drawdown_pct": 20.667,
+            "trades": 36,
+            "ending_eur": 396.67
           },
-          "training_score": -31.79
+          "training_score": -31.001
         },
         {
           "strategy": "rsi_14",
           "training": {
-            "return_pct": -30.081,
-            "max_drawdown_pct": 33.157,
-            "trades": 86,
-            "ending_eur": 349.6
+            "return_pct": -23.871,
+            "max_drawdown_pct": 27.962,
+            "trades": 82,
+            "ending_eur": 380.65
           },
-          "training_score": -46.659
+          "training_score": -37.852
         }
       ],
       "selected_strategy": "ma_12_48",
       "out_of_sample": {
-        "return_pct": -9.361,
-        "max_drawdown_pct": 10.017,
-        "trades": 10,
-        "ending_eur": 453.19
+        "return_pct": -5.799,
+        "max_drawdown_pct": 7.711,
+        "trades": 8,
+        "ending_eur": 471.01
       },
-      "out_of_sample_buy_hold_pct": -1.424,
+      "out_of_sample_buy_hold_pct": -7.062,
       "warning": "Research only; short historical samples do not predict profits."
     },
     "SOL": {
@@ -183,52 +183,52 @@
         {
           "strategy": "ma_12_48",
           "training": {
-            "return_pct": -8.793,
-            "max_drawdown_pct": 13.244,
-            "trades": 10,
-            "ending_eur": 456.03
+            "return_pct": -3.744,
+            "max_drawdown_pct": 8.004,
+            "trades": 8,
+            "ending_eur": 481.28
           },
-          "training_score": -15.415
+          "training_score": -7.746
         },
         {
           "strategy": "ma_4_12",
           "training": {
-            "return_pct": -12.15,
-            "max_drawdown_pct": 13.563,
-            "trades": 36,
-            "ending_eur": 439.25
+            "return_pct": -9.763,
+            "max_drawdown_pct": 11.215,
+            "trades": 32,
+            "ending_eur": 451.18
           },
-          "training_score": -18.931
+          "training_score": -15.37
         },
         {
           "strategy": "momentum_24",
           "training": {
-            "return_pct": -15.239,
-            "max_drawdown_pct": 17.868,
-            "trades": 36,
-            "ending_eur": 423.81
+            "return_pct": -9.87,
+            "max_drawdown_pct": 11.526,
+            "trades": 34,
+            "ending_eur": 450.65
           },
-          "training_score": -24.173
+          "training_score": -15.633
         },
         {
           "strategy": "rsi_14",
           "training": {
-            "return_pct": -30.834,
-            "max_drawdown_pct": 30.816,
-            "trades": 80,
-            "ending_eur": 345.83
+            "return_pct": -25.912,
+            "max_drawdown_pct": 26.916,
+            "trades": 70,
+            "ending_eur": 370.44
           },
-          "training_score": -46.242
+          "training_score": -39.37
         }
       ],
       "selected_strategy": "ma_12_48",
       "out_of_sample": {
-        "return_pct": -5.461,
+        "return_pct": -3.143,
         "max_drawdown_pct": 6.325,
-        "trades": 8,
-        "ending_eur": 472.69
+        "trades": 6,
+        "ending_eur": 484.29
       },
-      "out_of_sample_buy_hold_pct": -0.627,
+      "out_of_sample_buy_hold_pct": -1.251,
       "warning": "Research only; short historical samples do not predict profits."
     },
     "ADA": {
@@ -240,52 +240,52 @@
         {
           "strategy": "ma_12_48",
           "training": {
-            "return_pct": -18.863,
-            "max_drawdown_pct": 22.929,
-            "trades": 18,
-            "ending_eur": 405.69
+            "return_pct": -15.442,
+            "max_drawdown_pct": 15.869,
+            "trades": 16,
+            "ending_eur": 422.79
           },
-          "training_score": -30.328
+          "training_score": -23.377
         },
         {
           "strategy": "ma_4_12",
           "training": {
-            "return_pct": -26.995,
-            "max_drawdown_pct": 28.316,
-            "trades": 42,
-            "ending_eur": 365.03
+            "return_pct": -25.978,
+            "max_drawdown_pct": 26.378,
+            "trades": 40,
+            "ending_eur": 370.11
           },
-          "training_score": -41.153
-        },
-        {
-          "strategy": "rsi_14",
-          "training": {
-            "return_pct": -31.053,
-            "max_drawdown_pct": 34.828,
-            "trades": 92,
-            "ending_eur": 344.74
-          },
-          "training_score": -48.467
+          "training_score": -39.167
         },
         {
           "strategy": "momentum_24",
           "training": {
-            "return_pct": -32.651,
-            "max_drawdown_pct": 33.515,
-            "trades": 48,
-            "ending_eur": 336.75
+            "return_pct": -28.085,
+            "max_drawdown_pct": 28.085,
+            "trades": 46,
+            "ending_eur": 359.57
           },
-          "training_score": -49.409
+          "training_score": -42.127
+        },
+        {
+          "strategy": "rsi_14",
+          "training": {
+            "return_pct": -28.182,
+            "max_drawdown_pct": 32.936,
+            "trades": 88,
+            "ending_eur": 359.09
+          },
+          "training_score": -44.65
         }
       ],
       "selected_strategy": "ma_12_48",
       "out_of_sample": {
-        "return_pct": -6.307,
-        "max_drawdown_pct": 6.612,
-        "trades": 6,
-        "ending_eur": 468.46
+        "return_pct": -1.155,
+        "max_drawdown_pct": 4.076,
+        "trades": 4,
+        "ending_eur": 494.23
       },
-      "out_of_sample_buy_hold_pct": -3.302,
+      "out_of_sample_buy_hold_pct": -1.591,
       "warning": "Research only; short historical samples do not predict profits."
     },
     "DOGE": {
@@ -297,12 +297,12 @@
         {
           "strategy": "ma_12_48",
           "training": {
-            "return_pct": -10.647,
-            "max_drawdown_pct": 14.841,
-            "trades": 12,
-            "ending_eur": 446.76
+            "return_pct": -5.734,
+            "max_drawdown_pct": 7.517,
+            "trades": 10,
+            "ending_eur": 471.33
           },
-          "training_score": -18.067
+          "training_score": -9.492
         },
         {
           "strategy": "ma_4_12",
@@ -317,32 +317,32 @@
         {
           "strategy": "rsi_14",
           "training": {
-            "return_pct": -28.836,
-            "max_drawdown_pct": 32.012,
-            "trades": 84,
-            "ending_eur": 355.82
+            "return_pct": -26.311,
+            "max_drawdown_pct": 30.065,
+            "trades": 78,
+            "ending_eur": 368.45
           },
-          "training_score": -44.842
+          "training_score": -41.343
         },
         {
           "strategy": "momentum_24",
           "training": {
-            "return_pct": -31.702,
-            "max_drawdown_pct": 32.032,
-            "trades": 54,
-            "ending_eur": 341.49
+            "return_pct": -27.833,
+            "max_drawdown_pct": 27.833,
+            "trades": 52,
+            "ending_eur": 360.84
           },
-          "training_score": -47.718
+          "training_score": -41.749
         }
       ],
       "selected_strategy": "ma_12_48",
       "out_of_sample": {
-        "return_pct": -2.205,
-        "max_drawdown_pct": 6.65,
-        "trades": 6,
-        "ending_eur": 488.97
+        "return_pct": 1.506,
+        "max_drawdown_pct": 6.32,
+        "trades": 4,
+        "ending_eur": 507.53
       },
-      "out_of_sample_buy_hold_pct": 2.704,
+      "out_of_sample_buy_hold_pct": 3.339,
       "warning": "Research only; short historical samples do not predict profits."
     },
     "DOT": {
@@ -354,52 +354,52 @@
         {
           "strategy": "ma_12_48",
           "training": {
-            "return_pct": -6.259,
-            "max_drawdown_pct": 10.624,
-            "trades": 14,
-            "ending_eur": 468.71
+            "return_pct": -10.095,
+            "max_drawdown_pct": 10.095,
+            "trades": 12,
+            "ending_eur": 449.53
           },
-          "training_score": -11.571
+          "training_score": -15.143
         },
         {
           "strategy": "momentum_24",
           "training": {
-            "return_pct": -21.834,
-            "max_drawdown_pct": 23.576,
-            "trades": 40,
-            "ending_eur": 390.83
+            "return_pct": -21.455,
+            "max_drawdown_pct": 21.998,
+            "trades": 36,
+            "ending_eur": 392.72
           },
-          "training_score": -33.622
+          "training_score": -32.454
         },
         {
           "strategy": "ma_4_12",
           "training": {
-            "return_pct": -23.117,
-            "max_drawdown_pct": 24.486,
+            "return_pct": -25.854,
+            "max_drawdown_pct": 25.854,
             "trades": 40,
-            "ending_eur": 384.41
+            "ending_eur": 370.73
           },
-          "training_score": -35.36
+          "training_score": -38.781
         },
         {
           "strategy": "rsi_14",
           "training": {
-            "return_pct": -42.427,
-            "max_drawdown_pct": 44.628,
-            "trades": 84,
-            "ending_eur": 287.86
+            "return_pct": -37.872,
+            "max_drawdown_pct": 41.213,
+            "trades": 76,
+            "ending_eur": 310.64
           },
-          "training_score": -64.741
+          "training_score": -58.478
         }
       ],
       "selected_strategy": "ma_12_48",
       "out_of_sample": {
-        "return_pct": -2.464,
-        "max_drawdown_pct": 8.895,
-        "trades": 6,
-        "ending_eur": 487.68
+        "return_pct": 2.935,
+        "max_drawdown_pct": 5.303,
+        "trades": 4,
+        "ending_eur": 514.67
       },
-      "out_of_sample_buy_hold_pct": -1.773,
+      "out_of_sample_buy_hold_pct": -3.291,
       "warning": "Research only; short historical samples do not predict profits."
     },
     "LINK": {
@@ -411,52 +411,52 @@
         {
           "strategy": "ma_12_48",
           "training": {
-            "return_pct": -9.539,
-            "max_drawdown_pct": 15.562,
-            "trades": 14,
-            "ending_eur": 452.31
+            "return_pct": -5.769,
+            "max_drawdown_pct": 9.779,
+            "trades": 12,
+            "ending_eur": 471.16
           },
-          "training_score": -17.32
-        },
-        {
-          "strategy": "ma_4_12",
-          "training": {
-            "return_pct": -22.606,
-            "max_drawdown_pct": 23.981,
-            "trades": 36,
-            "ending_eur": 386.97
-          },
-          "training_score": -34.597
+          "training_score": -10.659
         },
         {
           "strategy": "momentum_24",
           "training": {
-            "return_pct": -25.14,
-            "max_drawdown_pct": 30.125,
-            "trades": 34,
-            "ending_eur": 374.3
+            "return_pct": -19.949,
+            "max_drawdown_pct": 24.102,
+            "trades": 32,
+            "ending_eur": 400.26
           },
-          "training_score": -40.203
+          "training_score": -32.0
+        },
+        {
+          "strategy": "ma_4_12",
+          "training": {
+            "return_pct": -22.775,
+            "max_drawdown_pct": 22.775,
+            "trades": 36,
+            "ending_eur": 386.13
+          },
+          "training_score": -34.162
         },
         {
           "strategy": "rsi_14",
           "training": {
-            "return_pct": -27.863,
-            "max_drawdown_pct": 30.655,
-            "trades": 80,
-            "ending_eur": 360.69
+            "return_pct": -23.99,
+            "max_drawdown_pct": 25.859,
+            "trades": 78,
+            "ending_eur": 380.05
           },
-          "training_score": -43.191
+          "training_score": -36.919
         }
       ],
       "selected_strategy": "ma_12_48",
       "out_of_sample": {
-        "return_pct": -6.84,
+        "return_pct": -4.062,
         "max_drawdown_pct": 8.949,
-        "trades": 8,
-        "ending_eur": 465.8
+        "trades": 6,
+        "ending_eur": 479.69
       },
-      "out_of_sample_buy_hold_pct": -1.609,
+      "out_of_sample_buy_hold_pct": -2.444,
       "warning": "Research only; short historical samples do not predict profits."
     },
     "LTC": {
@@ -468,52 +468,52 @@
         {
           "strategy": "ma_12_48",
           "training": {
-            "return_pct": -12.826,
-            "max_drawdown_pct": 16.901,
-            "trades": 10,
-            "ending_eur": 435.87
+            "return_pct": -6.362,
+            "max_drawdown_pct": 8.774,
+            "trades": 8,
+            "ending_eur": 468.19
           },
-          "training_score": -21.276
-        },
-        {
-          "strategy": "ma_4_12",
-          "training": {
-            "return_pct": -21.016,
-            "max_drawdown_pct": 23.618,
-            "trades": 34,
-            "ending_eur": 394.92
-          },
-          "training_score": -32.825
+          "training_score": -10.749
         },
         {
           "strategy": "momentum_24",
           "training": {
-            "return_pct": -23.832,
-            "max_drawdown_pct": 26.108,
-            "trades": 34,
-            "ending_eur": 380.84
+            "return_pct": -17.813,
+            "max_drawdown_pct": 19.357,
+            "trades": 32,
+            "ending_eur": 410.94
           },
-          "training_score": -36.886
+          "training_score": -27.491
+        },
+        {
+          "strategy": "ma_4_12",
+          "training": {
+            "return_pct": -24.314,
+            "max_drawdown_pct": 24.44,
+            "trades": 38,
+            "ending_eur": 378.43
+          },
+          "training_score": -36.534
         },
         {
           "strategy": "rsi_14",
           "training": {
-            "return_pct": -33.623,
-            "max_drawdown_pct": 37.37,
+            "return_pct": -33.152,
+            "max_drawdown_pct": 35.781,
             "trades": 80,
-            "ending_eur": 331.88
+            "ending_eur": 334.24
           },
-          "training_score": -52.308
+          "training_score": -51.043
         }
       ],
       "selected_strategy": "ma_12_48",
       "out_of_sample": {
-        "return_pct": -1.592,
-        "max_drawdown_pct": 4.967,
-        "trades": 6,
-        "ending_eur": 492.04
+        "return_pct": 1.221,
+        "max_drawdown_pct": 4.117,
+        "trades": 4,
+        "ending_eur": 506.1
       },
-      "out_of_sample_buy_hold_pct": 0.561,
+      "out_of_sample_buy_hold_pct": -1.334,
       "warning": "Research only; short historical samples do not predict profits."
     },
     "AVAX": {
@@ -525,12 +525,12 @@
         {
           "strategy": "ma_12_48",
           "training": {
-            "return_pct": -14.16,
-            "max_drawdown_pct": 17.265,
-            "trades": 12,
-            "ending_eur": 429.2
+            "return_pct": -11.832,
+            "max_drawdown_pct": 11.832,
+            "trades": 10,
+            "ending_eur": 440.84
           },
-          "training_score": -22.793
+          "training_score": -17.748
         },
         {
           "strategy": "ma_4_12",
@@ -545,32 +545,32 @@
         {
           "strategy": "rsi_14",
           "training": {
-            "return_pct": -27.486,
-            "max_drawdown_pct": 29.803,
-            "trades": 74,
-            "ending_eur": 362.57
+            "return_pct": -25.042,
+            "max_drawdown_pct": 28.098,
+            "trades": 70,
+            "ending_eur": 374.79
           },
-          "training_score": -42.388
+          "training_score": -39.091
         },
         {
           "strategy": "momentum_24",
           "training": {
-            "return_pct": -29.058,
-            "max_drawdown_pct": 29.305,
-            "trades": 46,
-            "ending_eur": 354.71
+            "return_pct": -29.024,
+            "max_drawdown_pct": 29.035,
+            "trades": 44,
+            "ending_eur": 354.88
           },
-          "training_score": -43.71
+          "training_score": -43.541
         }
       ],
       "selected_strategy": "ma_12_48",
       "out_of_sample": {
-        "return_pct": -7.665,
-        "max_drawdown_pct": 7.665,
-        "trades": 6,
-        "ending_eur": 461.68
+        "return_pct": -3.277,
+        "max_drawdown_pct": 4.463,
+        "trades": 4,
+        "ending_eur": 483.62
       },
-      "out_of_sample_buy_hold_pct": -5.364,
+      "out_of_sample_buy_hold_pct": -4.505,
       "warning": "Research only; short historical samples do not predict profits."
     }
   },
