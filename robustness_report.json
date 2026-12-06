@@ -1,34 +1,34 @@
 {
-  "generated_utc": "2026-12-05T12:16:15.533046+00:00",
+  "generated_utc": "2026-12-06T12:14:00.958073+00:00",
   "mode": "RESEARCH_ONLY_NO_ORDERS",
-  "source_generated_utc": "2026-12-05T12:16:13.378617+00:00",
+  "source_generated_utc": "2026-12-06T12:13:58.743193+00:00",
   "assets": {
     "BTC": {
       "folds": 3,
-      "mean_fold_return_pct": -1.8897,
-      "median_fold_return_pct": -2.855,
-      "worst_fold_return_pct": -3.053,
-      "best_fold_return_pct": 0.239,
-      "nonpositive_folds": 2,
+      "mean_fold_return_pct": -5.039,
+      "median_fold_return_pct": -3.016,
+      "worst_fold_return_pct": -11.066,
+      "best_fold_return_pct": -1.035,
+      "nonpositive_folds": 3,
       "bootstrap_mean_ci95_pct": [
-        -3.053,
-        0.239
+        -11.066,
+        -1.035
       ],
-      "bootstrap_probability_mean_positive": 0.04,
+      "bootstrap_probability_mean_positive": 0.0,
       "bootstrap_method": "Resample independent walk-forward fold returns; exploratory only",
       "eligible_for_live_or_paper_authorization": false,
       "caveat": "Three overlapping-regime folds are too few for reliable inference; bootstrap cannot fix inadequate history."
     },
     "ETH": {
       "folds": 3,
-      "mean_fold_return_pct": -2.2683,
-      "median_fold_return_pct": -3.15,
-      "worst_fold_return_pct": -4.611,
-      "best_fold_return_pct": 0.956,
+      "mean_fold_return_pct": -4.6213,
+      "median_fold_return_pct": -5.014,
+      "worst_fold_return_pct": -8.917,
+      "best_fold_return_pct": 0.067,
       "nonpositive_folds": 2,
       "bootstrap_mean_ci95_pct": [
-        -4.611,
-        0.956
+        -8.917,
+        0.067
       ],
       "bootstrap_probability_mean_positive": 0.04,
       "bootstrap_method": "Resample independent walk-forward fold returns; exploratory only",
@@ -37,14 +37,14 @@
     },
     "XRP": {
       "folds": 3,
-      "mean_fold_return_pct": -4.315,
-      "median_fold_return_pct": -3.641,
-      "worst_fold_return_pct": -6.629,
-      "best_fold_return_pct": -2.675,
+      "mean_fold_return_pct": -5.4067,
+      "median_fold_return_pct": -3.967,
+      "worst_fold_return_pct": -10.139,
+      "best_fold_return_pct": -2.114,
       "nonpositive_folds": 3,
       "bootstrap_mean_ci95_pct": [
-        -6.629,
-        -2.675
+        -10.139,
+        -2.114
       ],
       "bootstrap_probability_mean_positive": 0.0,
       "bootstrap_method": "Resample independent walk-forward fold returns; exploratory only",
@@ -53,110 +53,110 @@
     },
     "SOL": {
       "folds": 3,
-      "mean_fold_return_pct": -1.4483,
-      "median_fold_return_pct": -0.206,
-      "worst_fold_return_pct": -4.242,
-      "best_fold_return_pct": 0.103,
-      "nonpositive_folds": 2,
-      "bootstrap_mean_ci95_pct": [
-        -4.242,
-        0.103
-      ],
-      "bootstrap_probability_mean_positive": 0.04,
-      "bootstrap_method": "Resample independent walk-forward fold returns; exploratory only",
-      "eligible_for_live_or_paper_authorization": false,
-      "caveat": "Three overlapping-regime folds are too few for reliable inference; bootstrap cannot fix inadequate history."
-    },
-    "ADA": {
-      "folds": 3,
-      "mean_fold_return_pct": -3.7983,
-      "median_fold_return_pct": -1.794,
-      "worst_fold_return_pct": -8.999,
-      "best_fold_return_pct": -0.602,
+      "mean_fold_return_pct": -1.6727,
+      "median_fold_return_pct": -1.721,
+      "worst_fold_return_pct": -2.36,
+      "best_fold_return_pct": -0.937,
       "nonpositive_folds": 3,
       "bootstrap_mean_ci95_pct": [
-        -8.999,
-        -0.602
+        -2.36,
+        -0.937
       ],
       "bootstrap_probability_mean_positive": 0.0,
       "bootstrap_method": "Resample independent walk-forward fold returns; exploratory only",
       "eligible_for_live_or_paper_authorization": false,
       "caveat": "Three overlapping-regime folds are too few for reliable inference; bootstrap cannot fix inadequate history."
     },
-    "DOGE": {
+    "ADA": {
       "folds": 3,
-      "mean_fold_return_pct": -0.1817,
-      "median_fold_return_pct": -0.695,
-      "worst_fold_return_pct": -0.815,
-      "best_fold_return_pct": 0.965,
+      "mean_fold_return_pct": -2.613,
+      "median_fold_return_pct": -2.601,
+      "worst_fold_return_pct": -5.623,
+      "best_fold_return_pct": 0.385,
       "nonpositive_folds": 2,
       "bootstrap_mean_ci95_pct": [
-        -0.815,
-        0.965
+        -5.623,
+        0.385
       ],
-      "bootstrap_probability_mean_positive": 0.2375,
+      "bootstrap_probability_mean_positive": 0.0405,
+      "bootstrap_method": "Resample independent walk-forward fold returns; exploratory only",
+      "eligible_for_live_or_paper_authorization": false,
+      "caveat": "Three overlapping-regime folds are too few for reliable inference; bootstrap cannot fix inadequate history."
+    },
+    "DOGE": {
+      "folds": 3,
+      "mean_fold_return_pct": -0.2607,
+      "median_fold_return_pct": -0.996,
+      "worst_fold_return_pct": -1.582,
+      "best_fold_return_pct": 1.796,
+      "nonpositive_folds": 2,
+      "bootstrap_mean_ci95_pct": [
+        -1.582,
+        1.796
+      ],
+      "bootstrap_probability_mean_positive": 0.271,
       "bootstrap_method": "Resample independent walk-forward fold returns; exploratory only",
       "eligible_for_live_or_paper_authorization": false,
       "caveat": "Three overlapping-regime folds are too few for reliable inference; bootstrap cannot fix inadequate history."
     },
     "DOT": {
       "folds": 3,
-      "mean_fold_return_pct": -0.0463,
-      "median_fold_return_pct": -0.831,
-      "worst_fold_return_pct": -3.106,
-      "best_fold_return_pct": 3.798,
+      "mean_fold_return_pct": -0.5507,
+      "median_fold_return_pct": -1.342,
+      "worst_fold_return_pct": -2.806,
+      "best_fold_return_pct": 2.496,
       "nonpositive_folds": 2,
       "bootstrap_mean_ci95_pct": [
-        -3.106,
-        3.798
+        -2.806,
+        2.496
       ],
-      "bootstrap_probability_mean_positive": 0.3445,
+      "bootstrap_probability_mean_positive": 0.271,
       "bootstrap_method": "Resample independent walk-forward fold returns; exploratory only",
       "eligible_for_live_or_paper_authorization": false,
       "caveat": "Three overlapping-regime folds are too few for reliable inference; bootstrap cannot fix inadequate history."
     },
     "LINK": {
       "folds": 3,
-      "mean_fold_return_pct": -0.383,
-      "median_fold_return_pct": 1.149,
-      "worst_fold_return_pct": -5.152,
-      "best_fold_return_pct": 2.854,
-      "nonpositive_folds": 1,
+      "mean_fold_return_pct": -0.98,
+      "median_fold_return_pct": -1.691,
+      "worst_fold_return_pct": -4.243,
+      "best_fold_return_pct": 2.994,
+      "nonpositive_folds": 2,
       "bootstrap_mean_ci95_pct": [
-        -5.152,
-        2.854
+        -4.243,
+        2.994
       ],
-      "bootstrap_probability_mean_positive": 0.4265,
+      "bootstrap_probability_mean_positive": 0.2625,
       "bootstrap_method": "Resample independent walk-forward fold returns; exploratory only",
       "eligible_for_live_or_paper_authorization": false,
       "caveat": "Three overlapping-regime folds are too few for reliable inference; bootstrap cannot fix inadequate history."
     },
     "LTC": {
       "folds": 3,
-      "mean_fold_return_pct": 0.906,
-      "median_fold_return_pct": 1.462,
-      "worst_fold_return_pct": -1.339,
-      "best_fold_return_pct": 2.595,
+      "mean_fold_return_pct": 0.622,
+      "median_fold_return_pct": 0.287,
+      "worst_fold_return_pct": -1.042,
+      "best_fold_return_pct": 2.621,
       "nonpositive_folds": 1,
       "bootstrap_mean_ci95_pct": [
-        -1.339,
-        2.595
+        -1.042,
+        2.621
       ],
-      "bootstrap_probability_mean_positive": 0.7625,
+      "bootstrap_probability_mean_positive": 0.7505,
       "bootstrap_method": "Resample independent walk-forward fold returns; exploratory only",
       "eligible_for_live_or_paper_authorization": false,
       "caveat": "Three overlapping-regime folds are too few for reliable inference; bootstrap cannot fix inadequate history."
     },
     "AVAX": {
       "folds": 3,
-      "mean_fold_return_pct": -1.8563,
-      "median_fold_return_pct": -1.71,
-      "worst_fold_return_pct": -2.265,
-      "best_fold_return_pct": -1.594,
+      "mean_fold_return_pct": -2.4613,
+      "median_fold_return_pct": -3.206,
+      "worst_fold_return_pct": -3.65,
+      "best_fold_return_pct": -0.528,
       "nonpositive_folds": 3,
       "bootstrap_mean_ci95_pct": [
-        -2.265,
-        -1.594
+        -3.65,
+        -0.528
       ],
       "bootstrap_probability_mean_positive": 0.0,
       "bootstrap_method": "Resample independent walk-forward fold returns; exploratory only",

@@ -1,57 +1,57 @@
 {
-  "generated_utc": "2026-12-05T12:17:04.329435+00:00",
+  "generated_utc": "2026-12-06T12:14:42.605275+00:00",
   "mode": "READ_ONLY_NO_ORDERS",
-  "data_candles_sha256": "f653e043b307a496ee11d0df5fe7e25a31d6e7779debdf5ab0d9da240a35ff91",
+  "data_candles_sha256": "21523e282a6de1a665eca8cda11c82ff70e3eec3a41e3453f7435f3b58f94c1c",
   "market_dna": {
     "BTC": {
       "label": "DOWNTREND",
-      "trend_48h_pct": -16.869,
-      "volatility_daily_pct": 7.268
+      "trend_48h_pct": -11.757,
+      "volatility_daily_pct": 7.664
     },
     "ETH": {
       "label": "DOWNTREND",
-      "trend_48h_pct": -9.071,
-      "volatility_daily_pct": 7.009
+      "trend_48h_pct": -10.038,
+      "volatility_daily_pct": 8.638
     },
     "XRP": {
       "label": "DOWNTREND",
-      "trend_48h_pct": -15.124,
-      "volatility_daily_pct": 6.701
+      "trend_48h_pct": -8.281,
+      "volatility_daily_pct": 7.074
     },
     "SOL": {
       "label": "DOWNTREND",
-      "trend_48h_pct": -11.759,
-      "volatility_daily_pct": 7.752
+      "trend_48h_pct": -9.693,
+      "volatility_daily_pct": 8.273
     },
     "ADA": {
       "label": "DOWNTREND",
-      "trend_48h_pct": -11.894,
-      "volatility_daily_pct": 8.138
+      "trend_48h_pct": -9.552,
+      "volatility_daily_pct": 8.836
     },
     "DOGE": {
-      "label": "DOWNTREND",
-      "trend_48h_pct": -16.857,
-      "volatility_daily_pct": 9.201
+      "label": "HIGH_VOLATILITY",
+      "trend_48h_pct": -14.803,
+      "volatility_daily_pct": 10.279
     },
     "DOT": {
       "label": "HIGH_VOLATILITY",
-      "trend_48h_pct": -18.446,
-      "volatility_daily_pct": 10.793
+      "trend_48h_pct": -12.11,
+      "volatility_daily_pct": 10.269
     },
     "LINK": {
       "label": "DOWNTREND",
-      "trend_48h_pct": -11.141,
-      "volatility_daily_pct": 7.274
+      "trend_48h_pct": -12.079,
+      "volatility_daily_pct": 8.538
     },
     "LTC": {
       "label": "DOWNTREND",
-      "trend_48h_pct": -15.202,
-      "volatility_daily_pct": 7.381
+      "trend_48h_pct": -15.516,
+      "volatility_daily_pct": 8.68
     },
     "AVAX": {
       "label": "DOWNTREND",
-      "trend_48h_pct": -10.114,
-      "volatility_daily_pct": 7.689
+      "trend_48h_pct": -8.7,
+      "volatility_daily_pct": 8.029
     }
   },
   "correlation_breaker": {
@@ -61,161 +61,175 @@
           "BTC",
           "ETH"
         ],
-        "correlation": 0.9
+        "correlation": 0.903
       },
       {
         "pair": [
           "BTC",
           "XRP"
         ],
-        "correlation": 0.813
+        "correlation": 0.817
       },
       {
         "pair": [
           "BTC",
           "SOL"
         ],
-        "correlation": 0.869
+        "correlation": 0.872
       },
       {
         "pair": [
           "BTC",
           "ADA"
         ],
-        "correlation": 0.822
+        "correlation": 0.827
       },
       {
         "pair": [
           "BTC",
           "DOGE"
         ],
-        "correlation": 0.832
+        "correlation": 0.837
       },
       {
         "pair": [
           "BTC",
           "LINK"
         ],
-        "correlation": 0.832
+        "correlation": 0.841
       },
       {
         "pair": [
           "BTC",
           "AVAX"
         ],
-        "correlation": 0.804
+        "correlation": 0.813
       },
       {
         "pair": [
           "ETH",
           "XRP"
         ],
-        "correlation": 0.834
+        "correlation": 0.83
       },
       {
         "pair": [
           "ETH",
           "SOL"
         ],
-        "correlation": 0.909
+        "correlation": 0.903
       },
       {
         "pair": [
           "ETH",
           "ADA"
         ],
-        "correlation": 0.857
+        "correlation": 0.85
       },
       {
         "pair": [
           "ETH",
           "DOGE"
         ],
-        "correlation": 0.88
+        "correlation": 0.876
+      },
+      {
+        "pair": [
+          "ETH",
+          "DOT"
+        ],
+        "correlation": 0.802
       },
       {
         "pair": [
           "ETH",
           "LINK"
         ],
-        "correlation": 0.879
+        "correlation": 0.882
       },
       {
         "pair": [
           "ETH",
           "LTC"
         ],
-        "correlation": 0.818
+        "correlation": 0.814
       },
       {
         "pair": [
           "ETH",
           "AVAX"
         ],
-        "correlation": 0.842
+        "correlation": 0.843
       },
       {
         "pair": [
           "XRP",
           "SOL"
         ],
-        "correlation": 0.865
+        "correlation": 0.871
       },
       {
         "pair": [
           "XRP",
           "ADA"
-        ],
-        "correlation": 0.864
-      },
-      {
-        "pair": [
-          "XRP",
-          "DOGE"
         ],
         "correlation": 0.868
       },
       {
         "pair": [
           "XRP",
+          "DOGE"
+        ],
+        "correlation": 0.874
+      },
+      {
+        "pair": [
+          "XRP",
+          "DOT"
+        ],
+        "correlation": 0.803
+      },
+      {
+        "pair": [
+          "XRP",
           "LINK"
         ],
-        "correlation": 0.848
+        "correlation": 0.855
       },
       {
         "pair": [
           "XRP",
           "AVAX"
         ],
-        "correlation": 0.822
+        "correlation": 0.829
       },
       {
         "pair": [
           "SOL",
           "ADA"
         ],
-        "correlation": 0.884
+        "correlation": 0.883
       },
       {
         "pair": [
           "SOL",
           "DOGE"
         ],
-        "correlation": 0.902
+        "correlation": 0.901
       },
       {
         "pair": [
           "SOL",
           "DOT"
         ],
-        "correlation": 0.823
+        "correlation": 0.83
       },
       {
         "pair": [
           "SOL",
           "LINK"
         ],
-        "correlation": 0.894
+        "correlation": 0.897
       },
       {
         "pair": [
@@ -229,224 +243,224 @@
           "SOL",
           "AVAX"
         ],
-        "correlation": 0.864
+        "correlation": 0.87
       },
       {
         "pair": [
           "ADA",
           "DOGE"
         ],
-        "correlation": 0.94
+        "correlation": 0.935
       },
       {
         "pair": [
           "ADA",
           "DOT"
         ],
-        "correlation": 0.882
+        "correlation": 0.887
       },
       {
         "pair": [
           "ADA",
           "LINK"
         ],
-        "correlation": 0.91
+        "correlation": 0.908
       },
       {
         "pair": [
           "ADA",
           "LTC"
         ],
-        "correlation": 0.877
+        "correlation": 0.865
       },
       {
         "pair": [
           "ADA",
           "AVAX"
         ],
-        "correlation": 0.876
+        "correlation": 0.877
       },
       {
         "pair": [
           "DOGE",
           "DOT"
+        ],
+        "correlation": 0.88
+      },
+      {
+        "pair": [
+          "DOGE",
+          "LINK"
+        ],
+        "correlation": 0.907
+      },
+      {
+        "pair": [
+          "DOGE",
+          "LTC"
         ],
         "correlation": 0.875
       },
       {
         "pair": [
           "DOGE",
-          "LINK"
-        ],
-        "correlation": 0.905
-      },
-      {
-        "pair": [
-          "DOGE",
-          "LTC"
-        ],
-        "correlation": 0.873
-      },
-      {
-        "pair": [
-          "DOGE",
           "AVAX"
         ],
-        "correlation": 0.876
+        "correlation": 0.88
       },
       {
         "pair": [
           "DOT",
           "LINK"
         ],
-        "correlation": 0.843
+        "correlation": 0.851
       },
       {
         "pair": [
           "DOT",
           "LTC"
         ],
-        "correlation": 0.837
+        "correlation": 0.842
       },
       {
         "pair": [
           "DOT",
           "AVAX"
         ],
-        "correlation": 0.838
+        "correlation": 0.844
       },
       {
         "pair": [
           "LINK",
           "LTC"
         ],
-        "correlation": 0.852
+        "correlation": 0.854
       },
       {
         "pair": [
           "LINK",
           "AVAX"
         ],
-        "correlation": 0.867
+        "correlation": 0.871
       },
       {
         "pair": [
           "LTC",
           "AVAX"
         ],
-        "correlation": 0.819
+        "correlation": 0.821
       }
     ],
     "correlations": {
       "BTC": {
-        "ETH": 0.9,
-        "XRP": 0.813,
-        "SOL": 0.869,
-        "ADA": 0.822,
-        "DOGE": 0.832,
-        "DOT": 0.78,
-        "LINK": 0.832,
-        "LTC": 0.778,
-        "AVAX": 0.804
+        "ETH": 0.903,
+        "XRP": 0.817,
+        "SOL": 0.872,
+        "ADA": 0.827,
+        "DOGE": 0.837,
+        "DOT": 0.792,
+        "LINK": 0.841,
+        "LTC": 0.779,
+        "AVAX": 0.813
       },
       "ETH": {
-        "BTC": 0.9,
-        "XRP": 0.834,
-        "SOL": 0.909,
-        "ADA": 0.857,
-        "DOGE": 0.88,
-        "DOT": 0.796,
-        "LINK": 0.879,
-        "LTC": 0.818,
-        "AVAX": 0.842
+        "BTC": 0.903,
+        "XRP": 0.83,
+        "SOL": 0.903,
+        "ADA": 0.85,
+        "DOGE": 0.876,
+        "DOT": 0.802,
+        "LINK": 0.882,
+        "LTC": 0.814,
+        "AVAX": 0.843
       },
       "XRP": {
-        "BTC": 0.813,
-        "ETH": 0.834,
-        "SOL": 0.865,
-        "ADA": 0.864,
-        "DOGE": 0.868,
-        "DOT": 0.79,
-        "LINK": 0.848,
-        "LTC": 0.79,
-        "AVAX": 0.822
+        "BTC": 0.817,
+        "ETH": 0.83,
+        "SOL": 0.871,
+        "ADA": 0.868,
+        "DOGE": 0.874,
+        "DOT": 0.803,
+        "LINK": 0.855,
+        "LTC": 0.793,
+        "AVAX": 0.829
       },
       "SOL": {
-        "BTC": 0.869,
-        "ETH": 0.909,
-        "XRP": 0.865,
-        "ADA": 0.884,
-        "DOGE": 0.902,
-        "DOT": 0.823,
-        "LINK": 0.894,
+        "BTC": 0.872,
+        "ETH": 0.903,
+        "XRP": 0.871,
+        "ADA": 0.883,
+        "DOGE": 0.901,
+        "DOT": 0.83,
+        "LINK": 0.897,
         "LTC": 0.83,
-        "AVAX": 0.864
+        "AVAX": 0.87
       },
       "ADA": {
-        "BTC": 0.822,
-        "ETH": 0.857,
-        "XRP": 0.864,
-        "SOL": 0.884,
-        "DOGE": 0.94,
-        "DOT": 0.882,
-        "LINK": 0.91,
-        "LTC": 0.877,
-        "AVAX": 0.876
+        "BTC": 0.827,
+        "ETH": 0.85,
+        "XRP": 0.868,
+        "SOL": 0.883,
+        "DOGE": 0.935,
+        "DOT": 0.887,
+        "LINK": 0.908,
+        "LTC": 0.865,
+        "AVAX": 0.877
       },
       "DOGE": {
-        "BTC": 0.832,
-        "ETH": 0.88,
-        "XRP": 0.868,
-        "SOL": 0.902,
-        "ADA": 0.94,
-        "DOT": 0.875,
-        "LINK": 0.905,
-        "LTC": 0.873,
-        "AVAX": 0.876
+        "BTC": 0.837,
+        "ETH": 0.876,
+        "XRP": 0.874,
+        "SOL": 0.901,
+        "ADA": 0.935,
+        "DOT": 0.88,
+        "LINK": 0.907,
+        "LTC": 0.875,
+        "AVAX": 0.88
       },
       "DOT": {
-        "BTC": 0.78,
-        "ETH": 0.796,
-        "XRP": 0.79,
-        "SOL": 0.823,
-        "ADA": 0.882,
-        "DOGE": 0.875,
-        "LINK": 0.843,
-        "LTC": 0.837,
-        "AVAX": 0.838
+        "BTC": 0.792,
+        "ETH": 0.802,
+        "XRP": 0.803,
+        "SOL": 0.83,
+        "ADA": 0.887,
+        "DOGE": 0.88,
+        "LINK": 0.851,
+        "LTC": 0.842,
+        "AVAX": 0.844
       },
       "LINK": {
-        "BTC": 0.832,
-        "ETH": 0.879,
-        "XRP": 0.848,
-        "SOL": 0.894,
-        "ADA": 0.91,
-        "DOGE": 0.905,
-        "DOT": 0.843,
-        "LTC": 0.852,
-        "AVAX": 0.867
+        "BTC": 0.841,
+        "ETH": 0.882,
+        "XRP": 0.855,
+        "SOL": 0.897,
+        "ADA": 0.908,
+        "DOGE": 0.907,
+        "DOT": 0.851,
+        "LTC": 0.854,
+        "AVAX": 0.871
       },
       "LTC": {
-        "BTC": 0.778,
-        "ETH": 0.818,
-        "XRP": 0.79,
+        "BTC": 0.779,
+        "ETH": 0.814,
+        "XRP": 0.793,
         "SOL": 0.83,
-        "ADA": 0.877,
-        "DOGE": 0.873,
-        "DOT": 0.837,
-        "LINK": 0.852,
-        "AVAX": 0.819
+        "ADA": 0.865,
+        "DOGE": 0.875,
+        "DOT": 0.842,
+        "LINK": 0.854,
+        "AVAX": 0.821
       },
       "AVAX": {
-        "BTC": 0.804,
-        "ETH": 0.842,
-        "XRP": 0.822,
-        "SOL": 0.864,
-        "ADA": 0.876,
-        "DOGE": 0.876,
-        "DOT": 0.838,
-        "LINK": 0.867,
-        "LTC": 0.819
+        "BTC": 0.813,
+        "ETH": 0.843,
+        "XRP": 0.829,
+        "SOL": 0.87,
+        "ADA": 0.877,
+        "DOGE": 0.88,
+        "DOT": 0.844,
+        "LINK": 0.871,
+        "LTC": 0.821
       }
     }
   },
@@ -470,43 +484,43 @@
   },
   "drift_detector": {
     "BTC": {
-      "volatility_ratio": 1.656,
+      "volatility_ratio": 1.5,
       "flag": true
     },
     "ETH": {
-      "volatility_ratio": 1.28,
+      "volatility_ratio": 1.197,
       "flag": false
     },
     "XRP": {
-      "volatility_ratio": 1.169,
+      "volatility_ratio": 1.104,
       "flag": false
     },
     "SOL": {
-      "volatility_ratio": 1.274,
+      "volatility_ratio": 1.175,
       "flag": false
     },
     "ADA": {
-      "volatility_ratio": 1.258,
+      "volatility_ratio": 1.148,
       "flag": false
     },
     "DOGE": {
-      "volatility_ratio": 1.375,
+      "volatility_ratio": 1.25,
       "flag": false
     },
     "DOT": {
-      "volatility_ratio": 1.445,
+      "volatility_ratio": 1.37,
       "flag": false
     },
     "LINK": {
-      "volatility_ratio": 1.209,
+      "volatility_ratio": 1.112,
       "flag": false
     },
     "LTC": {
-      "volatility_ratio": 1.23,
+      "volatility_ratio": 1.228,
       "flag": false
     },
     "AVAX": {
-      "volatility_ratio": 1.07,
+      "volatility_ratio": 1.004,
       "flag": false
     }
   },
@@ -537,50 +551,50 @@
   "counterfactual_lab": {
     "BTC": {
       "cash_pct": 0,
-      "buy_hold_after_costs_pct": -43.669
+      "buy_hold_after_costs_pct": -39.12
     },
     "ETH": {
       "cash_pct": 0,
-      "buy_hold_after_costs_pct": -40.555
+      "buy_hold_after_costs_pct": -35.375
     },
     "XRP": {
       "cash_pct": 0,
-      "buy_hold_after_costs_pct": -41.812
+      "buy_hold_after_costs_pct": -35.364
     },
     "SOL": {
       "cash_pct": 0,
-      "buy_hold_after_costs_pct": -38.879
+      "buy_hold_after_costs_pct": -31.573
     },
     "ADA": {
       "cash_pct": 0,
-      "buy_hold_after_costs_pct": -36.618
+      "buy_hold_after_costs_pct": -31.33
     },
     "DOGE": {
       "cash_pct": 0,
-      "buy_hold_after_costs_pct": -39.156
+      "buy_hold_after_costs_pct": -33.267
     },
     "DOT": {
       "cash_pct": 0,
-      "buy_hold_after_costs_pct": -45.375
+      "buy_hold_after_costs_pct": -42.771
     },
     "LINK": {
       "cash_pct": 0,
-      "buy_hold_after_costs_pct": -33.306
+      "buy_hold_after_costs_pct": -29.989
     },
     "LTC": {
       "cash_pct": 0,
-      "buy_hold_after_costs_pct": -37.817
+      "buy_hold_after_costs_pct": -35.771
     },
     "AVAX": {
       "cash_pct": 0,
-      "buy_hold_after_costs_pct": -36.101
+      "buy_hold_after_costs_pct": -32.255
     }
   },
   "reality_twin": {
     "momentum_96_0.04": {
-      "normal_net_pct": -6.175,
-      "stress_cost_proxy_pct_points": 6.4,
-      "stress_adjusted_proxy_pct": -12.575,
+      "normal_net_pct": -5.531,
+      "stress_cost_proxy_pct_points": 6.2,
+      "stress_adjusted_proxy_pct": -11.731,
       "method": "conservative extra 0.5 percentage points per order; proxy only"
     },
     "breakout_48": {
@@ -695,6 +709,13 @@
       "security_passed": true,
       "decision": "REJECT_PENDING_INDEPENDENT_VALIDATION"
     },
+    "trend_4_16": {
+      "research_positive": false,
+      "risk_check": false,
+      "independent_holdout_passed": false,
+      "security_passed": true,
+      "decision": "REJECT_PENDING_INDEPENDENT_VALIDATION"
+    },
     "breakout_12": {
       "research_positive": false,
       "risk_check": false,
@@ -703,13 +724,6 @@
       "decision": "REJECT_PENDING_INDEPENDENT_VALIDATION"
     },
     "reversion_24": {
-      "research_positive": false,
-      "risk_check": false,
-      "independent_holdout_passed": false,
-      "security_passed": true,
-      "decision": "REJECT_PENDING_INDEPENDENT_VALIDATION"
-    },
-    "trend_4_16": {
       "research_positive": false,
       "risk_check": false,
       "independent_holdout_passed": false,
@@ -772,7 +786,7 @@
       "AVAX": 720
     },
     "arena_strategy_count": 20,
-    "input_sha256": "f653e043b307a496ee11d0df5fe7e25a31d6e7779debdf5ab0d9da240a35ff91",
+    "input_sha256": "21523e282a6de1a665eca8cda11c82ff70e3eec3a41e3453f7435f3b58f94c1c",
     "method": "Exploratory in-sample diagnostics; no unseen holdout"
   },
   "trade_authorization": false,
