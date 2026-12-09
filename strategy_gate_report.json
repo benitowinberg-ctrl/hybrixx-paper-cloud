@@ -1,12 +1,10 @@
 {
   "mode": "RESEARCH_ONLY_NO_ORDERS",
-  "source_generated_utc": "2026-12-08T14:40:56.378950+00:00",
+  "source_generated_utc": "2026-12-09T17:01:35.450695+00:00",
   "assets": {
     "BTC": {
-      "decision": "NO_TRADE",
-      "reasons": [
-        "NONPOSITIVE_NET_RETURN"
-      ],
+      "decision": "RESEARCH_CANDIDATE",
+      "reasons": [],
       "selected_strategy": "ma_12_48",
       "note": "Research screening only, never an automatic trading authorization."
     },
@@ -67,8 +65,10 @@
       "note": "Research screening only, never an automatic trading authorization."
     },
     "LTC": {
-      "decision": "RESEARCH_CANDIDATE",
-      "reasons": [],
+      "decision": "NO_TRADE",
+      "reasons": [
+        "NONPOSITIVE_NET_RETURN"
+      ],
       "selected_strategy": "ma_12_48",
       "note": "Research screening only, never an automatic trading authorization."
     },
