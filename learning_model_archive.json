@@ -1,204 +1,5 @@
 [
   {
-    "sha256": "a76beeb051c226822865274a922b0d2b44be76a8beffafa7a619bfd24db94ce8",
-    "payload": {
-      "source_generated_utc": "2026-12-07T13:52:32.316820+00:00",
-      "trade_authorization": false,
-      "models": {
-        "BTC": {
-          "feature_names": [
-            "return_1",
-            "return_6",
-            "return_24",
-            "volatility_12",
-            "trend_12_48"
-          ],
-          "weights": [
-            -0.1003496,
-            -0.0605885,
-            -0.0341674,
-            0.0370847,
-            -0.0567569
-          ],
-          "bias": -0.0489231,
-          "holdout_model_frozen": true,
-          "signal_authorized": false
-        },
-        "ETH": {
-          "feature_names": [
-            "return_1",
-            "return_6",
-            "return_24",
-            "volatility_12",
-            "trend_12_48"
-          ],
-          "weights": [
-            -0.0444034,
-            -0.0346062,
-            -0.0600624,
-            -0.0168218,
-            -0.0678748
-          ],
-          "bias": -0.0162678,
-          "holdout_model_frozen": true,
-          "signal_authorized": false
-        },
-        "XRP": {
-          "feature_names": [
-            "return_1",
-            "return_6",
-            "return_24",
-            "volatility_12",
-            "trend_12_48"
-          ],
-          "weights": [
-            0.0411282,
-            -0.0207443,
-            -0.0396296,
-            0.0755541,
-            -0.0686809
-          ],
-          "bias": -0.0305799,
-          "holdout_model_frozen": true,
-          "signal_authorized": false
-        },
-        "SOL": {
-          "feature_names": [
-            "return_1",
-            "return_6",
-            "return_24",
-            "volatility_12",
-            "trend_12_48"
-          ],
-          "weights": [
-            -0.0519089,
-            -0.0806941,
-            -0.0227142,
-            0.0076211,
-            -0.0268662
-          ],
-          "bias": 0.0594102,
-          "holdout_model_frozen": true,
-          "signal_authorized": false
-        },
-        "ADA": {
-          "feature_names": [
-            "return_1",
-            "return_6",
-            "return_24",
-            "volatility_12",
-            "trend_12_48"
-          ],
-          "weights": [
-            0.071624,
-            -0.0267757,
-            0.0115671,
-            0.0192476,
-            -0.0091612
-          ],
-          "bias": -0.1090559,
-          "holdout_model_frozen": true,
-          "signal_authorized": false
-        },
-        "DOGE": {
-          "feature_names": [
-            "return_1",
-            "return_6",
-            "return_24",
-            "volatility_12",
-            "trend_12_48"
-          ],
-          "weights": [
-            0.0085239,
-            -0.1020407,
-            -0.0672867,
-            0.0549956,
-            -0.0353425
-          ],
-          "bias": -0.0223422,
-          "holdout_model_frozen": true,
-          "signal_authorized": false
-        },
-        "DOT": {
-          "feature_names": [
-            "return_1",
-            "return_6",
-            "return_24",
-            "volatility_12",
-            "trend_12_48"
-          ],
-          "weights": [
-            0.0288936,
-            -0.1313495,
-            0.0035377,
-            0.0570107,
-            -0.0318029
-          ],
-          "bias": -0.1033487,
-          "holdout_model_frozen": true,
-          "signal_authorized": false
-        },
-        "LINK": {
-          "feature_names": [
-            "return_1",
-            "return_6",
-            "return_24",
-            "volatility_12",
-            "trend_12_48"
-          ],
-          "weights": [
-            -0.0483895,
-            -0.0949773,
-            -0.0559948,
-            -0.0073957,
-            -0.0244642
-          ],
-          "bias": -0.1312594,
-          "holdout_model_frozen": true,
-          "signal_authorized": false
-        },
-        "LTC": {
-          "feature_names": [
-            "return_1",
-            "return_6",
-            "return_24",
-            "volatility_12",
-            "trend_12_48"
-          ],
-          "weights": [
-            0.0280697,
-            -0.0479153,
-            -0.1164848,
-            0.0501145,
-            -0.0652892
-          ],
-          "bias": 0.0227835,
-          "holdout_model_frozen": true,
-          "signal_authorized": false
-        },
-        "AVAX": {
-          "feature_names": [
-            "return_1",
-            "return_6",
-            "return_24",
-            "volatility_12",
-            "trend_12_48"
-          ],
-          "weights": [
-            -0.0344565,
-            -0.0312852,
-            -0.0455982,
-            0.0543652,
-            -0.0772762
-          ],
-          "bias": 0.0242456,
-          "holdout_model_frozen": true,
-          "signal_authorized": false
-        }
-      }
-    }
-  },
-  {
     "sha256": "305ab037055ba134d15890c5f3a32591c6b1ba3fb73bc2b8a5bcbf445e527bdb",
     "payload": {
       "source_generated_utc": "2026-12-08T14:41:43.108322+00:00",
@@ -2381,6 +2182,205 @@
             -0.0959665
           ],
           "bias": 0.0135876,
+          "holdout_model_frozen": true,
+          "signal_authorized": false
+        }
+      }
+    }
+  },
+  {
+    "sha256": "95710f3884f8c47377a6b30170d17dd86694f0916f2c68123bb36494fd039d22",
+    "payload": {
+      "source_generated_utc": "2026-12-19T09:27:24.760746+00:00",
+      "trade_authorization": false,
+      "models": {
+        "BTC": {
+          "feature_names": [
+            "return_1",
+            "return_6",
+            "return_24",
+            "volatility_12",
+            "trend_12_48"
+          ],
+          "weights": [
+            -0.0249626,
+            -0.065626,
+            -0.0025095,
+            0.040694,
+            -0.0606453
+          ],
+          "bias": 0.1910729,
+          "holdout_model_frozen": true,
+          "signal_authorized": false
+        },
+        "ETH": {
+          "feature_names": [
+            "return_1",
+            "return_6",
+            "return_24",
+            "volatility_12",
+            "trend_12_48"
+          ],
+          "weights": [
+            -0.0900235,
+            -0.1351779,
+            -0.1217844,
+            0.0565964,
+            -0.2105272
+          ],
+          "bias": 0.1599366,
+          "holdout_model_frozen": true,
+          "signal_authorized": false
+        },
+        "XRP": {
+          "feature_names": [
+            "return_1",
+            "return_6",
+            "return_24",
+            "volatility_12",
+            "trend_12_48"
+          ],
+          "weights": [
+            -0.0770034,
+            -0.0731055,
+            -0.0176089,
+            0.0302804,
+            0.0114011
+          ],
+          "bias": -0.0174027,
+          "holdout_model_frozen": true,
+          "signal_authorized": false
+        },
+        "SOL": {
+          "feature_names": [
+            "return_1",
+            "return_6",
+            "return_24",
+            "volatility_12",
+            "trend_12_48"
+          ],
+          "weights": [
+            0.0049119,
+            -0.1002991,
+            -0.0975675,
+            0.0486392,
+            -0.1675574
+          ],
+          "bias": -0.0423621,
+          "holdout_model_frozen": true,
+          "signal_authorized": false
+        },
+        "ADA": {
+          "feature_names": [
+            "return_1",
+            "return_6",
+            "return_24",
+            "volatility_12",
+            "trend_12_48"
+          ],
+          "weights": [
+            0.0381268,
+            -0.2210978,
+            -0.0867965,
+            0.0647329,
+            -0.0721472
+          ],
+          "bias": -0.0382182,
+          "holdout_model_frozen": true,
+          "signal_authorized": false
+        },
+        "DOGE": {
+          "feature_names": [
+            "return_1",
+            "return_6",
+            "return_24",
+            "volatility_12",
+            "trend_12_48"
+          ],
+          "weights": [
+            -0.0556728,
+            -0.1207935,
+            -0.1187765,
+            0.0733813,
+            -0.1542777
+          ],
+          "bias": 0.1797458,
+          "holdout_model_frozen": true,
+          "signal_authorized": false
+        },
+        "DOT": {
+          "feature_names": [
+            "return_1",
+            "return_6",
+            "return_24",
+            "volatility_12",
+            "trend_12_48"
+          ],
+          "weights": [
+            -0.2029701,
+            -0.2854405,
+            -0.155087,
+            0.0107637,
+            -0.1334419
+          ],
+          "bias": -0.1183805,
+          "holdout_model_frozen": true,
+          "signal_authorized": false
+        },
+        "LINK": {
+          "feature_names": [
+            "return_1",
+            "return_6",
+            "return_24",
+            "volatility_12",
+            "trend_12_48"
+          ],
+          "weights": [
+            -0.1403141,
+            -0.2393162,
+            -0.149033,
+            0.0635641,
+            -0.1174897
+          ],
+          "bias": -0.1085061,
+          "holdout_model_frozen": true,
+          "signal_authorized": false
+        },
+        "LTC": {
+          "feature_names": [
+            "return_1",
+            "return_6",
+            "return_24",
+            "volatility_12",
+            "trend_12_48"
+          ],
+          "weights": [
+            -0.018062,
+            -0.0861838,
+            -0.1012551,
+            0.1074851,
+            -0.0266484
+          ],
+          "bias": 0.3142187,
+          "holdout_model_frozen": true,
+          "signal_authorized": false
+        },
+        "AVAX": {
+          "feature_names": [
+            "return_1",
+            "return_6",
+            "return_24",
+            "volatility_12",
+            "trend_12_48"
+          ],
+          "weights": [
+            -0.1119497,
+            -0.1767909,
+            -0.0879587,
+            0.0540039,
+            -0.1201124
+          ],
+          "bias": 0.0222106,
           "holdout_model_frozen": true,
           "signal_authorized": false
         }

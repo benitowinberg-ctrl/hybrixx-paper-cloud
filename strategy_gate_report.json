@@ -1,21 +1,19 @@
 {
   "mode": "RESEARCH_ONLY_NO_ORDERS",
-  "source_generated_utc": "2026-12-18T09:51:51.965873+00:00",
+  "source_generated_utc": "2026-12-19T09:26:37.957746+00:00",
   "assets": {
     "BTC": {
-      "decision": "NO_TRADE",
-      "reasons": [
-        "NONPOSITIVE_NET_RETURN"
-      ],
-      "selected_strategy": "ma_12_48",
-      "note": "Research screening only, never an automatic trading authorization."
-    },
-    "ETH": {
       "decision": "NO_TRADE",
       "reasons": [
         "NONPOSITIVE_NET_RETURN",
         "INSUFFICIENT_BENCHMARK_EDGE"
       ],
+      "selected_strategy": "ma_12_48",
+      "note": "Research screening only, never an automatic trading authorization."
+    },
+    "ETH": {
+      "decision": "RESEARCH_CANDIDATE",
+      "reasons": [],
       "selected_strategy": "ma_12_48",
       "note": "Research screening only, never an automatic trading authorization."
     },
@@ -23,9 +21,10 @@
       "decision": "NO_TRADE",
       "reasons": [
         "NONPOSITIVE_NET_RETURN",
+        "EXCESSIVE_DRAWDOWN",
         "INSUFFICIENT_BENCHMARK_EDGE"
       ],
-      "selected_strategy": "ma_12_48",
+      "selected_strategy": "rsi_14",
       "note": "Research screening only, never an automatic trading authorization."
     },
     "SOL": {
@@ -34,23 +33,20 @@
         "NONPOSITIVE_NET_RETURN",
         "INSUFFICIENT_BENCHMARK_EDGE"
       ],
-      "selected_strategy": "ma_12_48",
+      "selected_strategy": "ma_4_12",
       "note": "Research screening only, never an automatic trading authorization."
     },
     "ADA": {
       "decision": "NO_TRADE",
       "reasons": [
-        "NONPOSITIVE_NET_RETURN",
         "INSUFFICIENT_BENCHMARK_EDGE"
       ],
       "selected_strategy": "ma_12_48",
       "note": "Research screening only, never an automatic trading authorization."
     },
     "DOGE": {
-      "decision": "NO_TRADE",
-      "reasons": [
-        "NONPOSITIVE_NET_RETURN"
-      ],
+      "decision": "RESEARCH_CANDIDATE",
+      "reasons": [],
       "selected_strategy": "ma_12_48",
       "note": "Research screening only, never an automatic trading authorization."
     },
@@ -61,13 +57,12 @@
         "EXCESSIVE_DRAWDOWN",
         "INSUFFICIENT_BENCHMARK_EDGE"
       ],
-      "selected_strategy": "momentum_24",
+      "selected_strategy": "ma_12_48",
       "note": "Research screening only, never an automatic trading authorization."
     },
     "LINK": {
       "decision": "NO_TRADE",
       "reasons": [
-        "NONPOSITIVE_NET_RETURN",
         "INSUFFICIENT_BENCHMARK_EDGE"
       ],
       "selected_strategy": "ma_12_48",
@@ -76,6 +71,7 @@
     "LTC": {
       "decision": "NO_TRADE",
       "reasons": [
+        "EXCESSIVE_DRAWDOWN",
         "INSUFFICIENT_BENCHMARK_EDGE"
       ],
       "selected_strategy": "ma_12_48",
@@ -86,7 +82,7 @@
       "reasons": [
         "INSUFFICIENT_BENCHMARK_EDGE"
       ],
-      "selected_strategy": "ma_12_48",
+      "selected_strategy": "ma_4_12",
       "note": "Research screening only, never an automatic trading authorization."
     }
   },
