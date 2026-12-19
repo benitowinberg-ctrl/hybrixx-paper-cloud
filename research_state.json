@@ -1,7 +1,7 @@
 {
   "version": "0.1",
-  "generated_at_utc": "2026-12-19T08:07:42.895545+00:00",
-  "last_candle_utc": "2026-12-19T07:00:00+00:00",
+  "generated_at_utc": "2026-12-19T14:20:21.642706+00:00",
+  "last_candle_utc": "2026-12-19T13:00:00+00:00",
   "mode": "RESEARCH_ONLY",
   "market": "XRPEUR",
   "data_points": 720,
@@ -15,44 +15,44 @@
     "ranking": [
       {
         "strategy": "MA",
-        "mean_oos_return_pct": 2.3424,
+        "mean_oos_return_pct": 0.8461,
         "worst_oos_drawdown_pct": 5.053,
         "positive_folds": 2,
         "folds": 3
       },
       {
-        "strategy": "Donchian",
-        "mean_oos_return_pct": 1.4823,
-        "worst_oos_drawdown_pct": 4.3783,
+        "strategy": "RSI",
+        "mean_oos_return_pct": 0.4918,
+        "worst_oos_drawdown_pct": 5.6218,
         "positive_folds": 2,
         "folds": 3
       },
       {
         "strategy": "Breakout",
-        "mean_oos_return_pct": 1.1873,
+        "mean_oos_return_pct": 0.2114,
         "worst_oos_drawdown_pct": 4.9593,
         "positive_folds": 1,
         "folds": 3
       },
       {
-        "strategy": "Momentum",
-        "mean_oos_return_pct": -1.1198,
-        "worst_oos_drawdown_pct": 8.8034,
-        "positive_folds": 1,
+        "strategy": "Donchian",
+        "mean_oos_return_pct": -0.1537,
+        "worst_oos_drawdown_pct": 5.4016,
+        "positive_folds": 2,
         "folds": 3
       },
       {
-        "strategy": "RSI",
-        "mean_oos_return_pct": -1.2212,
-        "worst_oos_drawdown_pct": 8.4934,
+        "strategy": "Momentum",
+        "mean_oos_return_pct": -2.0789,
+        "worst_oos_drawdown_pct": 8.8034,
         "positive_folds": 1,
         "folds": 3
       }
     ],
     "folds": [
       {
-        "test_start": "2026-12-04T20:00:00+00:00",
-        "test_end": "2026-12-08T19:00:00+00:00",
+        "test_start": "2026-12-05T02:00:00+00:00",
+        "test_end": "2026-12-09T01:00:00+00:00",
         "results": [
           {
             "strategy": "MA",
@@ -63,7 +63,7 @@
               "orders": 4
             },
             "out_of_sample": {
-              "return_pct": 4.9722,
+              "return_pct": 4.4373,
               "drawdown_pct": 3.6921,
               "orders": 1
             }
@@ -114,33 +114,33 @@
             "strategy": "RSI",
             "parameter": 30,
             "training": {
-              "return_pct": -15.9233,
-              "drawdown_pct": 17.8917,
+              "return_pct": -22.759,
+              "drawdown_pct": 24.5674,
               "orders": 3
             },
             "out_of_sample": {
-              "return_pct": -4.5158,
-              "drawdown_pct": 8.4934,
+              "return_pct": 2.3133,
+              "drawdown_pct": 5.6218,
               "orders": 2
             }
           }
         ]
       },
       {
-        "test_start": "2026-12-09T08:00:00+00:00",
-        "test_end": "2026-12-13T07:00:00+00:00",
+        "test_start": "2026-12-09T14:00:00+00:00",
+        "test_end": "2026-12-13T13:00:00+00:00",
         "results": [
           {
             "strategy": "MA",
-            "parameter": 12,
+            "parameter": 8,
             "training": {
-              "return_pct": 4.1763,
-              "drawdown_pct": 3.6921,
-              "orders": 2
+              "return_pct": 4.3274,
+              "drawdown_pct": 4.3623,
+              "orders": 5
             },
             "out_of_sample": {
-              "return_pct": -0.454,
-              "drawdown_pct": 4.3314,
+              "return_pct": -3.8531,
+              "drawdown_pct": 4.2866,
               "orders": 3
             }
           },
@@ -148,27 +148,27 @@
             "strategy": "Momentum",
             "parameter": 30,
             "training": {
-              "return_pct": 0.4038,
-              "drawdown_pct": 5.8425,
-              "orders": 14
+              "return_pct": -0.9978,
+              "drawdown_pct": 6.8212,
+              "orders": 17
             },
             "out_of_sample": {
-              "return_pct": -5.4358,
-              "drawdown_pct": 6.9602,
-              "orders": 19
+              "return_pct": -8.041,
+              "drawdown_pct": 8.041,
+              "orders": 18
             }
           },
           {
             "strategy": "Breakout",
-            "parameter": 30,
+            "parameter": 15,
             "training": {
-              "return_pct": -1.0668,
-              "drawdown_pct": 3.7125,
-              "orders": 4
+              "return_pct": -0.0692,
+              "drawdown_pct": 5.3005,
+              "orders": 7
             },
             "out_of_sample": {
-              "return_pct": -1.933,
-              "drawdown_pct": 4.1727,
+              "return_pct": -4.287,
+              "drawdown_pct": 4.3225,
               "orders": 5
             }
           },
@@ -176,13 +176,13 @@
             "strategy": "Donchian",
             "parameter": 15,
             "training": {
-              "return_pct": 3.9179,
-              "drawdown_pct": 4.0004,
-              "orders": 2
+              "return_pct": 4.3478,
+              "drawdown_pct": 4.345,
+              "orders": 3
             },
             "out_of_sample": {
-              "return_pct": -1.028,
-              "drawdown_pct": 4.3783,
+              "return_pct": -5.3666,
+              "drawdown_pct": 5.4016,
               "orders": 5
             }
           },
@@ -190,9 +190,9 @@
             "strategy": "RSI",
             "parameter": 40,
             "training": {
-              "return_pct": -17.4096,
-              "drawdown_pct": 21.1939,
-              "orders": 5
+              "return_pct": -15.844,
+              "drawdown_pct": 20.166,
+              "orders": 6
             },
             "out_of_sample": {
               "return_pct": -2.1049,
@@ -203,19 +203,19 @@
         ]
       },
       {
-        "test_start": "2026-12-15T08:00:00+00:00",
-        "test_end": "2026-12-19T07:00:00+00:00",
+        "test_start": "2026-12-15T14:00:00+00:00",
+        "test_end": "2026-12-19T13:00:00+00:00",
         "results": [
           {
             "strategy": "MA",
             "parameter": 8,
             "training": {
-              "return_pct": -0.6909,
-              "drawdown_pct": 4.195,
+              "return_pct": -4.5389,
+              "drawdown_pct": 4.5389,
               "orders": 4
             },
             "out_of_sample": {
-              "return_pct": 2.5091,
+              "return_pct": 1.9542,
               "drawdown_pct": 5.053,
               "orders": 3
             }
@@ -224,26 +224,26 @@
             "strategy": "Momentum",
             "parameter": 10,
             "training": {
-              "return_pct": -1.4458,
-              "drawdown_pct": 3.8409,
+              "return_pct": -4.186,
+              "drawdown_pct": 4.186,
               "orders": 10
             },
             "out_of_sample": {
-              "return_pct": 4.9213,
+              "return_pct": 4.6493,
               "drawdown_pct": 2.5257,
-              "orders": 7
+              "orders": 8
             }
           },
           {
             "strategy": "Breakout",
             "parameter": 15,
             "training": {
-              "return_pct": -0.4027,
-              "drawdown_pct": 4.6331,
+              "return_pct": -3.7529,
+              "drawdown_pct": 4.469,
               "orders": 6
             },
             "out_of_sample": {
-              "return_pct": 5.9757,
+              "return_pct": 5.4021,
               "drawdown_pct": 3.3885,
               "orders": 3
             }
@@ -252,12 +252,12 @@
             "strategy": "Donchian",
             "parameter": 15,
             "training": {
-              "return_pct": -1.526,
-              "drawdown_pct": 5.7088,
+              "return_pct": -4.8385,
+              "drawdown_pct": 5.5465,
               "orders": 6
             },
             "out_of_sample": {
-              "return_pct": 5.2142,
+              "return_pct": 4.6447,
               "drawdown_pct": 3.628,
               "orders": 3
             }
@@ -266,14 +266,14 @@
             "strategy": "RSI",
             "parameter": 30,
             "training": {
-              "return_pct": -4.2411,
+              "return_pct": -1.723,
               "drawdown_pct": 4.4696,
-              "orders": 3
+              "orders": 4
             },
             "out_of_sample": {
-              "return_pct": 2.9571,
-              "drawdown_pct": 0.8476,
-              "orders": 4
+              "return_pct": 1.2671,
+              "drawdown_pct": 0.4113,
+              "orders": 2
             }
           }
         ]
@@ -295,7 +295,7 @@
   },
   "intelligence_core": {
     "version": "0.2",
-    "generated_at_utc": "2026-12-19T08:07:42.895569+00:00",
+    "generated_at_utc": "2026-12-19T14:20:21.642727+00:00",
     "operating_mode": "PAPER_RESEARCH_ONLY",
     "trade_permission": false,
     "automatic_order_execution": false,
@@ -303,27 +303,27 @@
     "research_candidates": [
       {
         "strategy": "MA",
-        "research_score": -0.1841,
-        "status": "EXPLORATORY_ONLY"
-      },
-      {
-        "strategy": "Donchian",
-        "research_score": -0.7069,
+        "research_score": -1.6804,
         "status": "EXPLORATORY_ONLY"
       },
       {
         "strategy": "Breakout",
-        "research_score": -1.2923,
+        "research_score": -2.2683,
         "status": "EXPLORATORY_ONLY"
       },
       {
         "strategy": "RSI",
-        "research_score": -5.4679,
+        "research_score": -2.3191,
+        "status": "EXPLORATORY_ONLY"
+      },
+      {
+        "strategy": "Donchian",
+        "research_score": -2.8545,
         "status": "EXPLORATORY_ONLY"
       },
       {
         "strategy": "Momentum",
-        "research_score": -5.5215,
+        "research_score": -6.4806,
         "status": "EXPLORATORY_ONLY"
       }
     ],
@@ -342,27 +342,27 @@
   },
   "learning_history": {
     "status": "DESCRIPTIVE_ONLY",
-    "observations": 376,
+    "observations": 377,
     "changes": [
       {
         "strategy": "Breakout",
-        "delta_mean_oos_pct": -0.2233
+        "delta_mean_oos_pct": -1.6751
       },
       {
         "strategy": "Donchian",
-        "delta_mean_oos_pct": 0.1662
+        "delta_mean_oos_pct": -2.3886
       },
       {
         "strategy": "MA",
-        "delta_mean_oos_pct": 1.2509
+        "delta_mean_oos_pct": -0.7699
       },
       {
         "strategy": "Momentum",
-        "delta_mean_oos_pct": -0.7217
+        "delta_mean_oos_pct": -1.5611
       },
       {
         "strategy": "RSI",
-        "delta_mean_oos_pct": 1.8234
+        "delta_mean_oos_pct": 2.8906
       }
     ],
     "message": "Changes reflect rolling recalculations, not out-of-sample forward performance."
