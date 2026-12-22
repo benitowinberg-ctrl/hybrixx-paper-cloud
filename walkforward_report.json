@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-21T10:54:31.515737+00:00",
+  "generated_utc": "2026-12-22T10:30:44.625914+00:00",
   "mode": "RESEARCH_ONLY_NO_ORDERS",
   "interval_minutes": 60,
   "assets": {
@@ -8,9 +8,9 @@
         "candles": 720,
         "missing_intervals": 0,
         "coverage_pct": 100.0,
-        "start_utc": "2026-11-21T10:00:00+00:00",
-        "end_utc": "2026-12-21T09:00:00+00:00",
-        "sha256": "ffab207a35fc6c2e8027cee45bcd8451750292c919094718c917a2956dd31cf3",
+        "start_utc": "2026-11-22T10:00:00+00:00",
+        "end_utc": "2026-12-22T09:00:00+00:00",
+        "sha256": "5557ce37c222d83c5cae68d339a1d1d840e4aa4fc45d1abdf76f453801ddda15",
         "sufficient_for_multi_year_validation": false
       },
       "folds": [
@@ -21,10 +21,10 @@
           "test_end_exclusive": 480,
           "selected_strategy": "ma_12_48",
           "out_of_sample": {
-            "return_pct": -2.107,
+            "return_pct": -3.856,
             "max_drawdown_pct": 6.361,
-            "trades": 6,
-            "ending_eur": 489.47
+            "trades": 8,
+            "ending_eur": 480.72
           },
           "cash_benchmark": {
             "return_pct": 0.0,
@@ -40,10 +40,10 @@
           "test_end_exclusive": 600,
           "selected_strategy": "ma_12_48",
           "out_of_sample": {
-            "return_pct": -0.115,
-            "max_drawdown_pct": 2.04,
-            "trades": 2,
-            "ending_eur": 499.42
+            "return_pct": -1.931,
+            "max_drawdown_pct": 3.207,
+            "trades": 4,
+            "ending_eur": 490.35
           },
           "cash_benchmark": {
             "return_pct": 0.0,
@@ -59,10 +59,10 @@
           "test_end_exclusive": 720,
           "selected_strategy": "ma_12_48",
           "out_of_sample": {
-            "return_pct": -1.861,
+            "return_pct": -2.104,
             "max_drawdown_pct": 4.774,
             "trades": 4,
-            "ending_eur": 490.7
+            "ending_eur": 489.48
           },
           "cash_benchmark": {
             "return_pct": 0.0,
@@ -73,9 +73,9 @@
         }
       ],
       "fold_count": 3,
-      "mean_holdout_return_pct": -1.361,
+      "mean_holdout_return_pct": -2.63,
       "positive_fold_fraction": 0.0,
-      "total_holdout_trades": 12,
+      "total_holdout_trades": 16,
       "decision": "RESEARCH_ONLY_NOT_AUTHORIZED",
       "warning": "Short-window research; do not use to authorize paper or real trades."
     },
@@ -84,9 +84,9 @@
         "candles": 720,
         "missing_intervals": 0,
         "coverage_pct": 100.0,
-        "start_utc": "2026-11-21T10:00:00+00:00",
-        "end_utc": "2026-12-21T09:00:00+00:00",
-        "sha256": "5c390fe3c5af5b8de2f9cb2fad4b0ecee031676189425458b95da4081076c855",
+        "start_utc": "2026-11-22T10:00:00+00:00",
+        "end_utc": "2026-12-22T09:00:00+00:00",
+        "sha256": "4dff9c3d4f4068f33415ba46e8b82e114ff1cebd88a1701f4dc93b425e11e214",
         "sufficient_for_multi_year_validation": false
       },
       "folds": [
@@ -97,10 +97,10 @@
           "test_end_exclusive": 480,
           "selected_strategy": "ma_12_48",
           "out_of_sample": {
-            "return_pct": -4.542,
-            "max_drawdown_pct": 8.935,
+            "return_pct": -6.964,
+            "max_drawdown_pct": 7.862,
             "trades": 4,
-            "ending_eur": 477.29
+            "ending_eur": 465.18
           },
           "cash_benchmark": {
             "return_pct": 0.0,
@@ -116,10 +116,10 @@
           "test_end_exclusive": 600,
           "selected_strategy": "ma_12_48",
           "out_of_sample": {
-            "return_pct": 0.426,
+            "return_pct": 0.124,
             "max_drawdown_pct": 2.379,
-            "trades": 2,
-            "ending_eur": 502.13
+            "trades": 4,
+            "ending_eur": 500.62
           },
           "cash_benchmark": {
             "return_pct": 0.0,
@@ -135,10 +135,10 @@
           "test_end_exclusive": 720,
           "selected_strategy": "ma_12_48",
           "out_of_sample": {
-            "return_pct": 9.073,
+            "return_pct": 7.351,
             "max_drawdown_pct": 4.862,
             "trades": 2,
-            "ending_eur": 545.37
+            "ending_eur": 536.75
           },
           "cash_benchmark": {
             "return_pct": 0.0,
@@ -149,9 +149,9 @@
         }
       ],
       "fold_count": 3,
-      "mean_holdout_return_pct": 1.652,
+      "mean_holdout_return_pct": 0.17,
       "positive_fold_fraction": 0.667,
-      "total_holdout_trades": 8,
+      "total_holdout_trades": 10,
       "decision": "RESEARCH_ONLY_NOT_AUTHORIZED",
       "warning": "Short-window research; do not use to authorize paper or real trades."
     },
@@ -160,9 +160,9 @@
         "candles": 720,
         "missing_intervals": 0,
         "coverage_pct": 100.0,
-        "start_utc": "2026-11-21T10:00:00+00:00",
-        "end_utc": "2026-12-21T09:00:00+00:00",
-        "sha256": "d4ee05b34943f7e0ce7e317e807698b1de37eb4f18763f043772a4a1f8653aa2",
+        "start_utc": "2026-11-22T10:00:00+00:00",
+        "end_utc": "2026-12-22T09:00:00+00:00",
+        "sha256": "41a64b5a891e4a63114aeaa19efc1c2ecf7cfe16e604b8f14a7a19c727894801",
         "sufficient_for_multi_year_validation": false
       },
       "folds": [
@@ -173,10 +173,10 @@
           "test_end_exclusive": 480,
           "selected_strategy": "ma_12_48",
           "out_of_sample": {
-            "return_pct": -2.965,
-            "max_drawdown_pct": 6.952,
+            "return_pct": -6.099,
+            "max_drawdown_pct": 6.111,
             "trades": 4,
-            "ending_eur": 485.17
+            "ending_eur": 469.5
           },
           "cash_benchmark": {
             "return_pct": 0.0,
@@ -192,10 +192,10 @@
           "test_end_exclusive": 600,
           "selected_strategy": "ma_4_12",
           "out_of_sample": {
-            "return_pct": -5.36,
-            "max_drawdown_pct": 6.483,
+            "return_pct": -3.502,
+            "max_drawdown_pct": 5.804,
             "trades": 10,
-            "ending_eur": 473.2
+            "ending_eur": 482.49
           },
           "cash_benchmark": {
             "return_pct": 0.0,
@@ -211,10 +211,10 @@
           "test_end_exclusive": 720,
           "selected_strategy": "ma_12_48",
           "out_of_sample": {
-            "return_pct": 3.621,
+            "return_pct": 2.501,
             "max_drawdown_pct": 4.366,
             "trades": 2,
-            "ending_eur": 518.11
+            "ending_eur": 512.5
           },
           "cash_benchmark": {
             "return_pct": 0.0,
@@ -225,7 +225,7 @@
         }
       ],
       "fold_count": 3,
-      "mean_holdout_return_pct": -1.568,
+      "mean_holdout_return_pct": -2.367,
       "positive_fold_fraction": 0.333,
       "total_holdout_trades": 16,
       "decision": "RESEARCH_ONLY_NOT_AUTHORIZED",
@@ -236,9 +236,9 @@
         "candles": 720,
         "missing_intervals": 0,
         "coverage_pct": 100.0,
-        "start_utc": "2026-11-21T10:00:00+00:00",
-        "end_utc": "2026-12-21T09:00:00+00:00",
-        "sha256": "b80cc1d9800beb18e0c1773c8a0044c38cf8cdcba83bc7e7aef5aae34efbe73a",
+        "start_utc": "2026-11-22T10:00:00+00:00",
+        "end_utc": "2026-12-22T09:00:00+00:00",
+        "sha256": "ab9c1b46ec085d4eedb0930ed29c2bec0840e965d8e8efa5a012798edc912f65",
         "sufficient_for_multi_year_validation": false
       },
       "folds": [
@@ -249,10 +249,10 @@
           "test_end_exclusive": 480,
           "selected_strategy": "ma_12_48",
           "out_of_sample": {
-            "return_pct": -8.599,
-            "max_drawdown_pct": 9.974,
+            "return_pct": -9.062,
+            "max_drawdown_pct": 9.262,
             "trades": 4,
-            "ending_eur": 457.01
+            "ending_eur": 454.69
           },
           "cash_benchmark": {
             "return_pct": 0.0,
@@ -268,10 +268,10 @@
           "test_end_exclusive": 600,
           "selected_strategy": "ma_4_12",
           "out_of_sample": {
-            "return_pct": -6.807,
-            "max_drawdown_pct": 7.114,
-            "trades": 12,
-            "ending_eur": 465.97
+            "return_pct": -6.403,
+            "max_drawdown_pct": 7.797,
+            "trades": 14,
+            "ending_eur": 467.98
           },
           "cash_benchmark": {
             "return_pct": 0.0,
@@ -287,10 +287,10 @@
           "test_end_exclusive": 720,
           "selected_strategy": "ma_4_12",
           "out_of_sample": {
-            "return_pct": 4.899,
+            "return_pct": -0.052,
             "max_drawdown_pct": 4.804,
-            "trades": 6,
-            "ending_eur": 524.49
+            "trades": 8,
+            "ending_eur": 499.74
           },
           "cash_benchmark": {
             "return_pct": 0.0,
@@ -301,9 +301,9 @@
         }
       ],
       "fold_count": 3,
-      "mean_holdout_return_pct": -3.502,
-      "positive_fold_fraction": 0.333,
-      "total_holdout_trades": 22,
+      "mean_holdout_return_pct": -5.172,
+      "positive_fold_fraction": 0.0,
+      "total_holdout_trades": 26,
       "decision": "RESEARCH_ONLY_NOT_AUTHORIZED",
       "warning": "Short-window research; do not use to authorize paper or real trades."
     },
@@ -312,161 +312,9 @@
         "candles": 720,
         "missing_intervals": 0,
         "coverage_pct": 100.0,
-        "start_utc": "2026-11-21T10:00:00+00:00",
-        "end_utc": "2026-12-21T09:00:00+00:00",
-        "sha256": "d32ef9e086d45b75bd8c68741966889650feec121b8b2cfca191bf6b8f669cab",
-        "sufficient_for_multi_year_validation": false
-      },
-      "folds": [
-        {
-          "train_start": 0,
-          "train_end_exclusive": 360,
-          "test_start": 360,
-          "test_end_exclusive": 480,
-          "selected_strategy": "ma_12_48",
-          "out_of_sample": {
-            "return_pct": -3.378,
-            "max_drawdown_pct": 5.159,
-            "trades": 6,
-            "ending_eur": 483.11
-          },
-          "cash_benchmark": {
-            "return_pct": 0.0,
-            "max_drawdown_pct": 0.0,
-            "trades": 0,
-            "ending_eur": 500.0
-          }
-        },
-        {
-          "train_start": 120,
-          "train_end_exclusive": 480,
-          "test_start": 480,
-          "test_end_exclusive": 600,
-          "selected_strategy": "ma_12_48",
-          "out_of_sample": {
-            "return_pct": -0.717,
-            "max_drawdown_pct": 0.359,
-            "trades": 2,
-            "ending_eur": 496.41
-          },
-          "cash_benchmark": {
-            "return_pct": 0.0,
-            "max_drawdown_pct": 0.0,
-            "trades": 0,
-            "ending_eur": 500.0
-          }
-        },
-        {
-          "train_start": 240,
-          "train_end_exclusive": 600,
-          "test_start": 600,
-          "test_end_exclusive": 720,
-          "selected_strategy": "ma_12_48",
-          "out_of_sample": {
-            "return_pct": 3.222,
-            "max_drawdown_pct": 3.563,
-            "trades": 4,
-            "ending_eur": 516.11
-          },
-          "cash_benchmark": {
-            "return_pct": 0.0,
-            "max_drawdown_pct": 0.0,
-            "trades": 0,
-            "ending_eur": 500.0
-          }
-        }
-      ],
-      "fold_count": 3,
-      "mean_holdout_return_pct": -0.291,
-      "positive_fold_fraction": 0.333,
-      "total_holdout_trades": 12,
-      "decision": "RESEARCH_ONLY_NOT_AUTHORIZED",
-      "warning": "Short-window research; do not use to authorize paper or real trades."
-    },
-    "DOGE": {
-      "data_quality": {
-        "candles": 720,
-        "missing_intervals": 0,
-        "coverage_pct": 100.0,
-        "start_utc": "2026-11-21T10:00:00+00:00",
-        "end_utc": "2026-12-21T09:00:00+00:00",
-        "sha256": "b18c39568041a80f517b38700fc827e604664021a15fbe26a8ce27376d6c0836",
-        "sufficient_for_multi_year_validation": false
-      },
-      "folds": [
-        {
-          "train_start": 0,
-          "train_end_exclusive": 360,
-          "test_start": 360,
-          "test_end_exclusive": 480,
-          "selected_strategy": "ma_12_48",
-          "out_of_sample": {
-            "return_pct": -5.582,
-            "max_drawdown_pct": 8.242,
-            "trades": 4,
-            "ending_eur": 472.09
-          },
-          "cash_benchmark": {
-            "return_pct": 0.0,
-            "max_drawdown_pct": 0.0,
-            "trades": 0,
-            "ending_eur": 500.0
-          }
-        },
-        {
-          "train_start": 120,
-          "train_end_exclusive": 480,
-          "test_start": 480,
-          "test_end_exclusive": 600,
-          "selected_strategy": "ma_12_48",
-          "out_of_sample": {
-            "return_pct": -0.257,
-            "max_drawdown_pct": 2.77,
-            "trades": 2,
-            "ending_eur": 498.71
-          },
-          "cash_benchmark": {
-            "return_pct": 0.0,
-            "max_drawdown_pct": 0.0,
-            "trades": 0,
-            "ending_eur": 500.0
-          }
-        },
-        {
-          "train_start": 240,
-          "train_end_exclusive": 600,
-          "test_start": 600,
-          "test_end_exclusive": 720,
-          "selected_strategy": "ma_12_48",
-          "out_of_sample": {
-            "return_pct": 6.525,
-            "max_drawdown_pct": 4.68,
-            "trades": 2,
-            "ending_eur": 532.63
-          },
-          "cash_benchmark": {
-            "return_pct": 0.0,
-            "max_drawdown_pct": 0.0,
-            "trades": 0,
-            "ending_eur": 500.0
-          }
-        }
-      ],
-      "fold_count": 3,
-      "mean_holdout_return_pct": 0.229,
-      "positive_fold_fraction": 0.333,
-      "total_holdout_trades": 8,
-      "decision": "RESEARCH_ONLY_NOT_AUTHORIZED",
-      "warning": "Short-window research; do not use to authorize paper or real trades."
-    },
-    "DOT": {
-      "data_quality": {
-        "candles": 720,
-        "missing_intervals": 0,
-        "coverage_pct": 100.0,
-        "start_utc": "2026-11-21T10:00:00+00:00",
-        "end_utc": "2026-12-21T09:00:00+00:00",
-        "sha256": "c2628b82950b6f558e106e170b4c90eda8948a060084f41082fcbc702f2c0f1b",
+        "start_utc": "2026-11-22T10:00:00+00:00",
+        "end_utc": "2026-12-22T09:00:00+00:00",
+        "sha256": "4f4b4ff0426e8c7a434e8025cb4b78ea4d3126a8a7e4e256f2d626b7253a65a3",
         "sufficient_for_multi_year_validation": false
       },
       "folds": [
@@ -477,10 +325,10 @@
           "test_end_exclusive": 480,
           "selected_strategy": "momentum_24",
           "out_of_sample": {
-            "return_pct": -9.702,
-            "max_drawdown_pct": 11.49,
-            "trades": 18,
-            "ending_eur": 451.49
+            "return_pct": -10.963,
+            "max_drawdown_pct": 10.642,
+            "trades": 16,
+            "ending_eur": 445.18
           },
           "cash_benchmark": {
             "return_pct": 0.0,
@@ -496,10 +344,162 @@
           "test_end_exclusive": 600,
           "selected_strategy": "ma_12_48",
           "out_of_sample": {
-            "return_pct": -6.863,
-            "max_drawdown_pct": 8.23,
+            "return_pct": -1.24,
+            "max_drawdown_pct": 2.846,
             "trades": 4,
-            "ending_eur": 465.68
+            "ending_eur": 493.8
+          },
+          "cash_benchmark": {
+            "return_pct": 0.0,
+            "max_drawdown_pct": 0.0,
+            "trades": 0,
+            "ending_eur": 500.0
+          }
+        },
+        {
+          "train_start": 240,
+          "train_end_exclusive": 600,
+          "test_start": 600,
+          "test_end_exclusive": 720,
+          "selected_strategy": "ma_12_48",
+          "out_of_sample": {
+            "return_pct": 3.16,
+            "max_drawdown_pct": 3.563,
+            "trades": 2,
+            "ending_eur": 515.8
+          },
+          "cash_benchmark": {
+            "return_pct": 0.0,
+            "max_drawdown_pct": 0.0,
+            "trades": 0,
+            "ending_eur": 500.0
+          }
+        }
+      ],
+      "fold_count": 3,
+      "mean_holdout_return_pct": -3.014,
+      "positive_fold_fraction": 0.333,
+      "total_holdout_trades": 22,
+      "decision": "RESEARCH_ONLY_NOT_AUTHORIZED",
+      "warning": "Short-window research; do not use to authorize paper or real trades."
+    },
+    "DOGE": {
+      "data_quality": {
+        "candles": 720,
+        "missing_intervals": 0,
+        "coverage_pct": 100.0,
+        "start_utc": "2026-11-22T10:00:00+00:00",
+        "end_utc": "2026-12-22T09:00:00+00:00",
+        "sha256": "c411b71cec9a215569e65fc275cea926f7938353260524f4b5632801fa2d1137",
+        "sufficient_for_multi_year_validation": false
+      },
+      "folds": [
+        {
+          "train_start": 0,
+          "train_end_exclusive": 360,
+          "test_start": 360,
+          "test_end_exclusive": 480,
+          "selected_strategy": "ma_12_48",
+          "out_of_sample": {
+            "return_pct": -7.626,
+            "max_drawdown_pct": 7.755,
+            "trades": 6,
+            "ending_eur": 461.87
+          },
+          "cash_benchmark": {
+            "return_pct": 0.0,
+            "max_drawdown_pct": 0.0,
+            "trades": 0,
+            "ending_eur": 500.0
+          }
+        },
+        {
+          "train_start": 120,
+          "train_end_exclusive": 480,
+          "test_start": 480,
+          "test_end_exclusive": 600,
+          "selected_strategy": "ma_12_48",
+          "out_of_sample": {
+            "return_pct": -1.214,
+            "max_drawdown_pct": 3.518,
+            "trades": 4,
+            "ending_eur": 493.93
+          },
+          "cash_benchmark": {
+            "return_pct": 0.0,
+            "max_drawdown_pct": 0.0,
+            "trades": 0,
+            "ending_eur": 500.0
+          }
+        },
+        {
+          "train_start": 240,
+          "train_end_exclusive": 600,
+          "test_start": 600,
+          "test_end_exclusive": 720,
+          "selected_strategy": "ma_4_12",
+          "out_of_sample": {
+            "return_pct": 3.254,
+            "max_drawdown_pct": 4.51,
+            "trades": 8,
+            "ending_eur": 516.27
+          },
+          "cash_benchmark": {
+            "return_pct": 0.0,
+            "max_drawdown_pct": 0.0,
+            "trades": 0,
+            "ending_eur": 500.0
+          }
+        }
+      ],
+      "fold_count": 3,
+      "mean_holdout_return_pct": -1.862,
+      "positive_fold_fraction": 0.333,
+      "total_holdout_trades": 18,
+      "decision": "RESEARCH_ONLY_NOT_AUTHORIZED",
+      "warning": "Short-window research; do not use to authorize paper or real trades."
+    },
+    "DOT": {
+      "data_quality": {
+        "candles": 720,
+        "missing_intervals": 0,
+        "coverage_pct": 100.0,
+        "start_utc": "2026-11-22T10:00:00+00:00",
+        "end_utc": "2026-12-22T09:00:00+00:00",
+        "sha256": "ad6464e9b6756225440bbef794c20abd13ed309810f311310db79f331ff768c7",
+        "sufficient_for_multi_year_validation": false
+      },
+      "folds": [
+        {
+          "train_start": 0,
+          "train_end_exclusive": 360,
+          "test_start": 360,
+          "test_end_exclusive": 480,
+          "selected_strategy": "momentum_24",
+          "out_of_sample": {
+            "return_pct": -12.93,
+            "max_drawdown_pct": 13.018,
+            "trades": 24,
+            "ending_eur": 435.35
+          },
+          "cash_benchmark": {
+            "return_pct": 0.0,
+            "max_drawdown_pct": 0.0,
+            "trades": 0,
+            "ending_eur": 500.0
+          }
+        },
+        {
+          "train_start": 120,
+          "train_end_exclusive": 480,
+          "test_start": 480,
+          "test_end_exclusive": 600,
+          "selected_strategy": "ma_12_48",
+          "out_of_sample": {
+            "return_pct": -6.889,
+            "max_drawdown_pct": 8.011,
+            "trades": 8,
+            "ending_eur": 465.55
           },
           "cash_benchmark": {
             "return_pct": 0.0,
@@ -515,10 +515,10 @@
           "test_end_exclusive": 720,
           "selected_strategy": "rsi_14",
           "out_of_sample": {
-            "return_pct": -11.281,
-            "max_drawdown_pct": 11.281,
-            "trades": 24,
-            "ending_eur": 443.59
+            "return_pct": -7.48,
+            "max_drawdown_pct": 7.48,
+            "trades": 20,
+            "ending_eur": 462.6
           },
           "cash_benchmark": {
             "return_pct": 0.0,
@@ -529,9 +529,9 @@
         }
       ],
       "fold_count": 3,
-      "mean_holdout_return_pct": -9.282,
+      "mean_holdout_return_pct": -9.1,
       "positive_fold_fraction": 0.0,
-      "total_holdout_trades": 46,
+      "total_holdout_trades": 52,
       "decision": "RESEARCH_ONLY_NOT_AUTHORIZED",
       "warning": "Short-window research; do not use to authorize paper or real trades."
     },
@@ -540,9 +540,9 @@
         "candles": 720,
         "missing_intervals": 0,
         "coverage_pct": 100.0,
-        "start_utc": "2026-11-21T10:00:00+00:00",
-        "end_utc": "2026-12-21T09:00:00+00:00",
-        "sha256": "1c25efd8c96692fd6b2e86dd42754da0312562f86eea7fceffc3998ed46bafa2",
+        "start_utc": "2026-11-22T10:00:00+00:00",
+        "end_utc": "2026-12-22T09:00:00+00:00",
+        "sha256": "dd5ccd963b03d8e1668ae37a9b8a097d58e36de396556f3d4d4482253d55426e",
         "sufficient_for_multi_year_validation": false
       },
       "folds": [
@@ -553,10 +553,10 @@
           "test_end_exclusive": 480,
           "selected_strategy": "ma_12_48",
           "out_of_sample": {
-            "return_pct": -2.894,
-            "max_drawdown_pct": 5.057,
-            "trades": 4,
-            "ending_eur": 485.53
+            "return_pct": -4.92,
+            "max_drawdown_pct": 4.577,
+            "trades": 6,
+            "ending_eur": 475.4
           },
           "cash_benchmark": {
             "return_pct": 0.0,
@@ -572,10 +572,10 @@
           "test_end_exclusive": 600,
           "selected_strategy": "ma_12_48",
           "out_of_sample": {
-            "return_pct": -4.885,
-            "max_drawdown_pct": 4.885,
-            "trades": 6,
-            "ending_eur": 475.57
+            "return_pct": -4.676,
+            "max_drawdown_pct": 6.163,
+            "trades": 10,
+            "ending_eur": 476.62
           },
           "cash_benchmark": {
             "return_pct": 0.0,
@@ -591,10 +591,10 @@
           "test_end_exclusive": 720,
           "selected_strategy": "ma_12_48",
           "out_of_sample": {
-            "return_pct": 6.42,
+            "return_pct": 5.599,
             "max_drawdown_pct": 3.321,
-            "trades": 4,
-            "ending_eur": 532.1
+            "trades": 2,
+            "ending_eur": 527.99
           },
           "cash_benchmark": {
             "return_pct": 0.0,
@@ -605,9 +605,9 @@
         }
       ],
       "fold_count": 3,
-      "mean_holdout_return_pct": -0.453,
+      "mean_holdout_return_pct": -1.332,
       "positive_fold_fraction": 0.333,
-      "total_holdout_trades": 14,
+      "total_holdout_trades": 18,
       "decision": "RESEARCH_ONLY_NOT_AUTHORIZED",
       "warning": "Short-window research; do not use to authorize paper or real trades."
     },
@@ -616,9 +616,9 @@
         "candles": 720,
         "missing_intervals": 0,
         "coverage_pct": 100.0,
-        "start_utc": "2026-11-21T10:00:00+00:00",
-        "end_utc": "2026-12-21T09:00:00+00:00",
-        "sha256": "5edb06216e0c5362c047faa7f8a32b01629671f91cc3e1430d11640142001f94",
+        "start_utc": "2026-11-22T10:00:00+00:00",
+        "end_utc": "2026-12-22T09:00:00+00:00",
+        "sha256": "cf3f059f615f059a268637fbabcd39a387ddfb8980283f31ab1fe3e2e01b5217",
         "sufficient_for_multi_year_validation": false
       },
       "folds": [
@@ -629,10 +629,10 @@
           "test_end_exclusive": 480,
           "selected_strategy": "ma_12_48",
           "out_of_sample": {
-            "return_pct": 0.547,
-            "max_drawdown_pct": 5.113,
+            "return_pct": 7.269,
+            "max_drawdown_pct": 5.971,
             "trades": 4,
-            "ending_eur": 502.73
+            "ending_eur": 536.34
           },
           "cash_benchmark": {
             "return_pct": 0.0,
@@ -648,10 +648,10 @@
           "test_end_exclusive": 600,
           "selected_strategy": "ma_12_48",
           "out_of_sample": {
-            "return_pct": 5.909,
-            "max_drawdown_pct": 5.971,
+            "return_pct": -2.133,
+            "max_drawdown_pct": 6.03,
             "trades": 6,
-            "ending_eur": 529.54
+            "ending_eur": 489.34
           },
           "cash_benchmark": {
             "return_pct": 0.0,
@@ -667,10 +667,10 @@
           "test_end_exclusive": 720,
           "selected_strategy": "ma_12_48",
           "out_of_sample": {
-            "return_pct": -7.278,
-            "max_drawdown_pct": 7.848,
-            "trades": 8,
-            "ending_eur": 463.61
+            "return_pct": -4.166,
+            "max_drawdown_pct": 4.926,
+            "trades": 6,
+            "ending_eur": 479.17
           },
           "cash_benchmark": {
             "return_pct": 0.0,
@@ -681,9 +681,9 @@
         }
       ],
       "fold_count": 3,
-      "mean_holdout_return_pct": -0.274,
-      "positive_fold_fraction": 0.667,
-      "total_holdout_trades": 18,
+      "mean_holdout_return_pct": 0.323,
+      "positive_fold_fraction": 0.333,
+      "total_holdout_trades": 16,
       "decision": "RESEARCH_ONLY_NOT_AUTHORIZED",
       "warning": "Short-window research; do not use to authorize paper or real trades."
     },
@@ -692,9 +692,9 @@
         "candles": 720,
         "missing_intervals": 0,
         "coverage_pct": 100.0,
-        "start_utc": "2026-11-21T10:00:00+00:00",
-        "end_utc": "2026-12-21T09:00:00+00:00",
-        "sha256": "919adb52f4066c7c4c0f8d17aa44d38807a17d3a1066397f82230e65cbe4c78a",
+        "start_utc": "2026-11-22T10:00:00+00:00",
+        "end_utc": "2026-12-22T09:00:00+00:00",
+        "sha256": "1198d097d97f8cab60adf9d13e101b71833dc95c7c528604c0e2cc5011c35078",
         "sufficient_for_multi_year_validation": false
       },
       "folds": [
@@ -705,10 +705,10 @@
           "test_end_exclusive": 480,
           "selected_strategy": "ma_12_48",
           "out_of_sample": {
-            "return_pct": -5.232,
-            "max_drawdown_pct": 8.176,
-            "trades": 6,
-            "ending_eur": 473.84
+            "return_pct": -5.245,
+            "max_drawdown_pct": 6.896,
+            "trades": 8,
+            "ending_eur": 473.78
           },
           "cash_benchmark": {
             "return_pct": 0.0,
@@ -724,10 +724,10 @@
           "test_end_exclusive": 600,
           "selected_strategy": "ma_12_48",
           "out_of_sample": {
-            "return_pct": -1.364,
-            "max_drawdown_pct": 4.157,
-            "trades": 2,
-            "ending_eur": 493.18
+            "return_pct": 2.202,
+            "max_drawdown_pct": 4.369,
+            "trades": 4,
+            "ending_eur": 511.01
           },
           "cash_benchmark": {
             "return_pct": 0.0,
@@ -743,10 +743,10 @@
           "test_end_exclusive": 720,
           "selected_strategy": "ma_12_48",
           "out_of_sample": {
-            "return_pct": 7.349,
+            "return_pct": 2.006,
             "max_drawdown_pct": 3.329,
             "trades": 2,
-            "ending_eur": 536.74
+            "ending_eur": 510.03
           },
           "cash_benchmark": {
             "return_pct": 0.0,
@@ -757,9 +757,9 @@
         }
       ],
       "fold_count": 3,
-      "mean_holdout_return_pct": 0.251,
-      "positive_fold_fraction": 0.333,
-      "total_holdout_trades": 10,
+      "mean_holdout_return_pct": -0.346,
+      "positive_fold_fraction": 0.667,
+      "total_holdout_trades": 14,
       "decision": "RESEARCH_ONLY_NOT_AUTHORIZED",
       "warning": "Short-window research; do not use to authorize paper or real trades."
     }

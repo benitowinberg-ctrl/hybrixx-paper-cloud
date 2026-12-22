@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-21T10:54:28.829219+00:00",
+  "generated_utc": "2026-12-22T10:30:41.677406+00:00",
   "mode": "RESEARCH_ONLY_NO_ORDERS",
   "methodology": "Human-inspired discipline, not human transaction replication",
   "assets": {
@@ -21,22 +21,22 @@
         {
           "method": "trend_volatility_gate",
           "training": {
-            "ending_eur": 445.24,
-            "return_pct": -10.952,
-            "max_drawdown_pct": 11.605,
+            "ending_eur": 457.17,
+            "return_pct": -8.567,
+            "max_drawdown_pct": 10.281,
             "trades": 20
           },
-          "training_score": -16.755
+          "training_score": -13.707
         },
         {
           "method": "momentum_drawdown_guard",
           "training": {
-            "ending_eur": 416.12,
-            "return_pct": -16.776,
-            "max_drawdown_pct": 16.699,
+            "ending_eur": 417.88,
+            "return_pct": -16.423,
+            "max_drawdown_pct": 16.122,
             "trades": 32
           },
-          "training_score": -25.126
+          "training_score": -24.484
         }
       ],
       "selected": "stay_in_cash",
@@ -47,10 +47,10 @@
         "trades": 0
       },
       "existing_ma_12_48_baseline": {
-        "return_pct": -2.133,
-        "max_drawdown_pct": 5.128,
+        "return_pct": -3.294,
+        "max_drawdown_pct": 4.774,
         "trades": 6,
-        "ending_eur": 489.34
+        "ending_eur": 483.53
       },
       "caution": "No-trade cash is an eligible strategy; holdout is not a profit guarantee."
     },
@@ -72,22 +72,22 @@
         {
           "method": "trend_volatility_gate",
           "training": {
-            "ending_eur": 438.1,
-            "return_pct": -12.379,
-            "max_drawdown_pct": 13.445,
+            "ending_eur": 444.47,
+            "return_pct": -11.106,
+            "max_drawdown_pct": 14.227,
             "trades": 14
           },
-          "training_score": -19.102
+          "training_score": -18.22
         },
         {
           "method": "momentum_drawdown_guard",
           "training": {
-            "ending_eur": 420.66,
-            "return_pct": -15.867,
-            "max_drawdown_pct": 15.563,
-            "trades": 36
+            "ending_eur": 409.92,
+            "return_pct": -18.017,
+            "max_drawdown_pct": 17.721,
+            "trades": 42
           },
-          "training_score": -23.649
+          "training_score": -26.877
         }
       ],
       "selected": "stay_in_cash",
@@ -98,10 +98,10 @@
         "trades": 0
       },
       "existing_ma_12_48_baseline": {
-        "return_pct": 9.538,
+        "return_pct": 7.823,
         "max_drawdown_pct": 4.862,
         "trades": 4,
-        "ending_eur": 547.69
+        "ending_eur": 539.12
       },
       "caution": "No-trade cash is an eligible strategy; holdout is not a profit guarantee."
     },
@@ -123,22 +123,22 @@
         {
           "method": "trend_volatility_gate",
           "training": {
-            "ending_eur": 441.69,
-            "return_pct": -11.662,
-            "max_drawdown_pct": 13.214,
+            "ending_eur": 451.82,
+            "return_pct": -9.636,
+            "max_drawdown_pct": 12.291,
             "trades": 20
           },
-          "training_score": -18.269
+          "training_score": -15.781
         },
         {
           "method": "momentum_drawdown_guard",
           "training": {
-            "ending_eur": 387.55,
-            "return_pct": -22.49,
-            "max_drawdown_pct": 22.57,
+            "ending_eur": 390.02,
+            "return_pct": -21.996,
+            "max_drawdown_pct": 22.103,
             "trades": 40
           },
-          "training_score": -33.775
+          "training_score": -33.047
         }
       ],
       "selected": "stay_in_cash",
@@ -149,10 +149,10 @@
         "trades": 0
       },
       "existing_ma_12_48_baseline": {
-        "return_pct": 2.742,
+        "return_pct": 2.597,
         "max_drawdown_pct": 4.366,
         "trades": 4,
-        "ending_eur": 513.71
+        "ending_eur": 512.99
       },
       "caution": "No-trade cash is an eligible strategy; holdout is not a profit guarantee."
     },
@@ -172,24 +172,24 @@
           "training_score": 0.0
         },
         {
-          "method": "momentum_drawdown_guard",
-          "training": {
-            "ending_eur": 410.07,
-            "return_pct": -17.986,
-            "max_drawdown_pct": 17.69,
-            "trades": 44
-          },
-          "training_score": -26.831
-        },
-        {
           "method": "trend_volatility_gate",
           "training": {
-            "ending_eur": 410.48,
-            "return_pct": -17.903,
-            "max_drawdown_pct": 18.246,
+            "ending_eur": 413.88,
+            "return_pct": -17.224,
+            "max_drawdown_pct": 19.924,
             "trades": 26
           },
-          "training_score": -27.026
+          "training_score": -27.186
+        },
+        {
+          "method": "momentum_drawdown_guard",
+          "training": {
+            "ending_eur": 405.25,
+            "return_pct": -18.95,
+            "max_drawdown_pct": 18.95,
+            "trades": 44
+          },
+          "training_score": -28.425
         }
       ],
       "selected": "stay_in_cash",
@@ -200,10 +200,10 @@
         "trades": 0
       },
       "existing_ma_12_48_baseline": {
-        "return_pct": -2.024,
+        "return_pct": -2.079,
         "max_drawdown_pct": 6.496,
         "trades": 6,
-        "ending_eur": 489.88
+        "ending_eur": 489.61
       },
       "caution": "No-trade cash is an eligible strategy; holdout is not a profit guarantee."
     },
@@ -223,24 +223,24 @@
           "training_score": 0.0
         },
         {
-          "method": "momentum_drawdown_guard",
-          "training": {
-            "ending_eur": 448.45,
-            "return_pct": -10.31,
-            "max_drawdown_pct": 11.328,
-            "trades": 36
-          },
-          "training_score": -15.974
-        },
-        {
           "method": "trend_volatility_gate",
           "training": {
-            "ending_eur": 438.98,
-            "return_pct": -12.203,
-            "max_drawdown_pct": 13.999,
-            "trades": 20
+            "ending_eur": 453.45,
+            "return_pct": -9.309,
+            "max_drawdown_pct": 11.921,
+            "trades": 16
           },
-          "training_score": -19.203
+          "training_score": -15.269
+        },
+        {
+          "method": "momentum_drawdown_guard",
+          "training": {
+            "ending_eur": 450.32,
+            "return_pct": -9.937,
+            "max_drawdown_pct": 11.626,
+            "trades": 36
+          },
+          "training_score": -15.75
         }
       ],
       "selected": "stay_in_cash",
@@ -276,22 +276,22 @@
         {
           "method": "trend_volatility_gate",
           "training": {
-            "ending_eur": 456.14,
-            "return_pct": -8.772,
-            "max_drawdown_pct": 10.067,
+            "ending_eur": 472.01,
+            "return_pct": -5.598,
+            "max_drawdown_pct": 10.715,
             "trades": 20
           },
-          "training_score": -13.806
+          "training_score": -10.956
         },
         {
           "method": "momentum_drawdown_guard",
           "training": {
-            "ending_eur": 427.28,
-            "return_pct": -14.544,
-            "max_drawdown_pct": 15.289,
-            "trades": 34
+            "ending_eur": 426.79,
+            "return_pct": -14.642,
+            "max_drawdown_pct": 15.708,
+            "trades": 38
           },
-          "training_score": -22.189
+          "training_score": -22.496
         }
       ],
       "selected": "stay_in_cash",
@@ -302,10 +302,10 @@
         "trades": 0
       },
       "existing_ma_12_48_baseline": {
-        "return_pct": 6.251,
+        "return_pct": 3.986,
         "max_drawdown_pct": 4.68,
         "trades": 4,
-        "ending_eur": 531.26
+        "ending_eur": 519.93
       },
       "caution": "No-trade cash is an eligible strategy; holdout is not a profit guarantee."
     },
@@ -327,22 +327,22 @@
         {
           "method": "trend_volatility_gate",
           "training": {
-            "ending_eur": 429.02,
-            "return_pct": -14.196,
-            "max_drawdown_pct": 16.527,
+            "ending_eur": 431.62,
+            "return_pct": -13.676,
+            "max_drawdown_pct": 16.195,
             "trades": 20
           },
-          "training_score": -22.459
+          "training_score": -21.773
         },
         {
           "method": "momentum_drawdown_guard",
           "training": {
-            "ending_eur": 401.99,
-            "return_pct": -19.602,
-            "max_drawdown_pct": 19.312,
-            "trades": 46
+            "ending_eur": 417.69,
+            "return_pct": -16.462,
+            "max_drawdown_pct": 19.439,
+            "trades": 44
           },
-          "training_score": -29.258
+          "training_score": -26.181
         }
       ],
       "selected": "stay_in_cash",
@@ -353,10 +353,10 @@
         "trades": 0
       },
       "existing_ma_12_48_baseline": {
-        "return_pct": -1.509,
+        "return_pct": -0.326,
         "max_drawdown_pct": 8.011,
-        "trades": 8,
-        "ending_eur": 492.46
+        "trades": 6,
+        "ending_eur": 498.37
       },
       "caution": "No-trade cash is an eligible strategy; holdout is not a profit guarantee."
     },
@@ -378,22 +378,22 @@
         {
           "method": "trend_volatility_gate",
           "training": {
-            "ending_eur": 451.34,
-            "return_pct": -9.732,
-            "max_drawdown_pct": 12.751,
+            "ending_eur": 450.69,
+            "return_pct": -9.863,
+            "max_drawdown_pct": 14.454,
             "trades": 20
           },
-          "training_score": -16.107
+          "training_score": -17.09
         },
         {
           "method": "momentum_drawdown_guard",
           "training": {
-            "ending_eur": 405.39,
-            "return_pct": -18.921,
-            "max_drawdown_pct": 22.682,
-            "trades": 36
+            "ending_eur": 400.35,
+            "return_pct": -19.931,
+            "max_drawdown_pct": 24.367,
+            "trades": 34
           },
-          "training_score": -30.262
+          "training_score": -32.114
         }
       ],
       "selected": "stay_in_cash",
@@ -404,10 +404,10 @@
         "trades": 0
       },
       "existing_ma_12_48_baseline": {
-        "return_pct": 1.687,
-        "max_drawdown_pct": 6.134,
-        "trades": 10,
-        "ending_eur": 508.43
+        "return_pct": 2.376,
+        "max_drawdown_pct": 5.498,
+        "trades": 8,
+        "ending_eur": 511.88
       },
       "caution": "No-trade cash is an eligible strategy; holdout is not a profit guarantee."
     },
@@ -416,6 +416,16 @@
       "train_candles": 443,
       "test_candles": 217,
       "training_ranking": [
+        {
+          "method": "trend_volatility_gate",
+          "training": {
+            "ending_eur": 537.85,
+            "return_pct": 7.57,
+            "max_drawdown_pct": 9.789,
+            "trades": 24
+          },
+          "training_score": 2.676
+        },
         {
           "method": "stay_in_cash",
           "training": {
@@ -427,38 +437,28 @@
           "training_score": 0.0
         },
         {
-          "method": "trend_volatility_gate",
-          "training": {
-            "ending_eur": 496.91,
-            "return_pct": -0.617,
-            "max_drawdown_pct": 9.939,
-            "trades": 26
-          },
-          "training_score": -5.587
-        },
-        {
           "method": "momentum_drawdown_guard",
           "training": {
-            "ending_eur": 454.13,
-            "return_pct": -9.174,
+            "ending_eur": 478.42,
+            "return_pct": -4.316,
             "max_drawdown_pct": 17.23,
             "trades": 44
           },
-          "training_score": -17.789
+          "training_score": -12.931
         }
       ],
-      "selected": "stay_in_cash",
+      "selected": "trend_volatility_gate",
       "out_of_sample": {
-        "ending_eur": 500.0,
-        "return_pct": 0.0,
-        "max_drawdown_pct": 0.0,
-        "trades": 0
+        "ending_eur": 451.75,
+        "return_pct": -9.65,
+        "max_drawdown_pct": 9.65,
+        "trades": 18
       },
       "existing_ma_12_48_baseline": {
-        "return_pct": -5.555,
-        "max_drawdown_pct": 10.498,
+        "return_pct": -10.268,
+        "max_drawdown_pct": 10.819,
         "trades": 12,
-        "ending_eur": 472.23
+        "ending_eur": 448.66
       },
       "caution": "No-trade cash is an eligible strategy; holdout is not a profit guarantee."
     },
@@ -480,22 +480,22 @@
         {
           "method": "trend_volatility_gate",
           "training": {
-            "ending_eur": 422.14,
-            "return_pct": -15.571,
-            "max_drawdown_pct": 15.986,
-            "trades": 16
+            "ending_eur": 426.59,
+            "return_pct": -14.683,
+            "max_drawdown_pct": 17.281,
+            "trades": 14
           },
-          "training_score": -23.564
+          "training_score": -23.323
         },
         {
           "method": "momentum_drawdown_guard",
           "training": {
-            "ending_eur": 417.62,
-            "return_pct": -16.476,
-            "max_drawdown_pct": 18.414,
+            "ending_eur": 412.27,
+            "return_pct": -17.547,
+            "max_drawdown_pct": 17.575,
             "trades": 32
           },
-          "training_score": -25.683
+          "training_score": -26.334
         }
       ],
       "selected": "stay_in_cash",
@@ -506,10 +506,10 @@
         "trades": 0
       },
       "existing_ma_12_48_baseline": {
-        "return_pct": 5.218,
-        "max_drawdown_pct": 4.369,
+        "return_pct": 4.619,
+        "max_drawdown_pct": 4.713,
         "trades": 4,
-        "ending_eur": 526.09
+        "ending_eur": 523.09
       },
       "caution": "No-trade cash is an eligible strategy; holdout is not a profit guarantee."
     }
