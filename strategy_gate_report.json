@@ -1,11 +1,12 @@
 {
   "mode": "RESEARCH_ONLY_NO_ORDERS",
-  "source_generated_utc": "2026-12-22T10:30:39.238455+00:00",
+  "source_generated_utc": "2026-12-23T10:29:09.931234+00:00",
   "assets": {
     "BTC": {
       "decision": "NO_TRADE",
       "reasons": [
-        "NONPOSITIVE_NET_RETURN"
+        "NONPOSITIVE_NET_RETURN",
+        "INSUFFICIENT_BENCHMARK_EDGE"
       ],
       "selected_strategy": "ma_12_48",
       "note": "Research screening only, never an automatic trading authorization."
@@ -32,14 +33,18 @@
       "note": "Research screening only, never an automatic trading authorization."
     },
     "ADA": {
-      "decision": "RESEARCH_CANDIDATE",
-      "reasons": [],
+      "decision": "NO_TRADE",
+      "reasons": [
+        "INSUFFICIENT_BENCHMARK_EDGE"
+      ],
       "selected_strategy": "ma_12_48",
       "note": "Research screening only, never an automatic trading authorization."
     },
     "DOGE": {
-      "decision": "RESEARCH_CANDIDATE",
-      "reasons": [],
+      "decision": "NO_TRADE",
+      "reasons": [
+        "INSUFFICIENT_BENCHMARK_EDGE"
+      ],
       "selected_strategy": "ma_12_48",
       "note": "Research screening only, never an automatic trading authorization."
     },
