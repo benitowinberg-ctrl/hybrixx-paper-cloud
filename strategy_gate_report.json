@@ -1,11 +1,10 @@
 {
   "mode": "RESEARCH_ONLY_NO_ORDERS",
-  "source_generated_utc": "2026-12-24T10:42:10.445595+00:00",
+  "source_generated_utc": "2026-12-25T10:49:19.058835+00:00",
   "assets": {
     "BTC": {
       "decision": "NO_TRADE",
       "reasons": [
-        "NONPOSITIVE_NET_RETURN",
         "INSUFFICIENT_BENCHMARK_EDGE"
       ],
       "selected_strategy": "ma_12_48",
@@ -77,10 +76,8 @@
       "note": "Research screening only, never an automatic trading authorization."
     },
     "AVAX": {
-      "decision": "NO_TRADE",
-      "reasons": [
-        "INSUFFICIENT_BENCHMARK_EDGE"
-      ],
+      "decision": "RESEARCH_CANDIDATE",
+      "reasons": [],
       "selected_strategy": "ma_12_48",
       "note": "Research screening only, never an automatic trading authorization."
     }
