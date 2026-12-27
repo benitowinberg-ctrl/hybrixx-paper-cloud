@@ -2,12 +2,12 @@
   "version": "1",
   "mode": "TEN_ISOLATED_VIRTUAL_PAPER_ACCOUNTS",
   "market": "XRPEUR",
-  "last_candle_utc": "2026-12-27T12:00:00+00:00",
+  "last_candle_utc": "2026-12-27T17:00:00+00:00",
   "starting_eur_per_system": 500.0,
   "system_count": 10,
   "systems": {
     "Alpha": {
-      "last_candle_utc": "2026-12-27T12:00:00+00:00",
+      "last_candle_utc": "2026-12-27T17:00:00+00:00",
       "parameter": 12,
       "cash_eur": 500.0,
       "units": 0.0,
@@ -19,24 +19,24 @@
         "orders": 4
       },
       "historical_test": {
-        "return_pct": 3.5776,
-        "drawdown_pct": 3.7154,
-        "orders": 2
+        "return_pct": 2.8345,
+        "drawdown_pct": 4.061,
+        "orders": 3
       },
       "trades": [],
       "status": "EMERGENCY_LOCK_ACTIVE"
     },
     "Beta": {
-      "last_candle_utc": "2026-12-27T12:00:00+00:00",
+      "last_candle_utc": "2026-12-27T17:00:00+00:00",
       "parameter": 10,
       "cash_eur": 500.0,
       "units": 0.0,
       "equity_eur": 500.0,
       "pnl_eur": 0.0,
       "validation": {
-        "return_pct": 4.1694,
+        "return_pct": 5.8348,
         "drawdown_pct": 2.5252,
-        "orders": 10
+        "orders": 8
       },
       "historical_test": {
         "return_pct": -4.5437,
@@ -47,27 +47,27 @@
       "status": "EMERGENCY_LOCK_ACTIVE"
     },
     "Gamma": {
-      "last_candle_utc": "2026-12-27T12:00:00+00:00",
+      "last_candle_utc": "2026-12-27T17:00:00+00:00",
       "parameter": 1.6,
       "cash_eur": 500.0,
       "units": 0.0,
       "equity_eur": 500.0,
       "pnl_eur": 0.0,
       "validation": {
-        "return_pct": -3.7829,
-        "drawdown_pct": 5.8259,
+        "return_pct": -4.4612,
+        "drawdown_pct": 6.5325,
         "orders": 5
       },
       "historical_test": {
-        "return_pct": 2.3669,
+        "return_pct": 2.788,
         "drawdown_pct": 1.718,
-        "orders": 8
+        "orders": 6
       },
       "trades": [],
       "status": "EMERGENCY_LOCK_ACTIVE"
     },
     "Delta": {
-      "last_candle_utc": "2026-12-27T12:00:00+00:00",
+      "last_candle_utc": "2026-12-27T17:00:00+00:00",
       "parameter": 20,
       "cash_eur": 500.0,
       "units": 0.0,
@@ -79,27 +79,27 @@
         "orders": 6
       },
       "historical_test": {
-        "return_pct": -0.3728,
+        "return_pct": -0.5556,
         "drawdown_pct": 4.5211,
-        "orders": 5
+        "orders": 6
       },
       "trades": [],
       "status": "EMERGENCY_LOCK_ACTIVE"
     },
     "Epsilon": {
-      "last_candle_utc": "2026-12-27T12:00:00+00:00",
+      "last_candle_utc": "2026-12-27T17:00:00+00:00",
       "parameter": 35,
       "cash_eur": 500.0,
       "units": 0.0,
       "equity_eur": 500.0,
       "pnl_eur": 0.0,
       "validation": {
-        "return_pct": -1.454,
-        "drawdown_pct": 5.4335,
+        "return_pct": -2.1487,
+        "drawdown_pct": 6.143,
         "orders": 5
       },
       "historical_test": {
-        "return_pct": 3.3072,
+        "return_pct": 3.6152,
         "drawdown_pct": 2.6688,
         "orders": 6
       },
@@ -107,7 +107,7 @@
       "status": "EMERGENCY_LOCK_ACTIVE"
     },
     "Zeta": {
-      "last_candle_utc": "2026-12-27T12:00:00+00:00",
+      "last_candle_utc": "2026-12-27T17:00:00+00:00",
       "parameter": 0.025,
       "cash_eur": 500.0,
       "units": 0.0,
@@ -119,15 +119,15 @@
         "orders": 8
       },
       "historical_test": {
-        "return_pct": 0.6824,
-        "drawdown_pct": 4.1109,
-        "orders": 3
+        "return_pct": 0.0025,
+        "drawdown_pct": 5.1011,
+        "orders": 4
       },
       "trades": [],
       "status": "EMERGENCY_LOCK_ACTIVE"
     },
     "Eta": {
-      "last_candle_utc": "2026-12-27T12:00:00+00:00",
+      "last_candle_utc": "2026-12-27T17:00:00+00:00",
       "parameter": 20,
       "cash_eur": 500.0,
       "units": 0.0,
@@ -139,7 +139,7 @@
         "orders": 6
       },
       "historical_test": {
-        "return_pct": -1.7499,
+        "return_pct": -1.5866,
         "drawdown_pct": 4.5211,
         "orders": 5
       },
@@ -147,47 +147,47 @@
       "status": "EMERGENCY_LOCK_ACTIVE"
     },
     "Theta": {
-      "last_candle_utc": "2026-12-27T12:00:00+00:00",
+      "last_candle_utc": "2026-12-27T17:00:00+00:00",
       "parameter": 12,
       "cash_eur": 500.0,
       "units": 0.0,
       "equity_eur": 500.0,
       "pnl_eur": 0.0,
       "validation": {
-        "return_pct": 1.765,
+        "return_pct": 2.8008,
         "drawdown_pct": 3.727,
         "orders": 12
       },
       "historical_test": {
-        "return_pct": 0.1164,
-        "drawdown_pct": 5.4441,
+        "return_pct": 0.2827,
+        "drawdown_pct": 6.0827,
         "orders": 11
       },
       "trades": [],
       "status": "EMERGENCY_LOCK_ACTIVE"
     },
     "Iota": {
-      "last_candle_utc": "2026-12-27T12:00:00+00:00",
+      "last_candle_utc": "2026-12-27T17:00:00+00:00",
       "parameter": 1.8,
       "cash_eur": 500.0,
       "units": 0.0,
       "equity_eur": 500.0,
       "pnl_eur": 0.0,
       "validation": {
-        "return_pct": -3.7829,
-        "drawdown_pct": 5.8259,
+        "return_pct": -4.4612,
+        "drawdown_pct": 6.5325,
         "orders": 5
       },
       "historical_test": {
-        "return_pct": 2.8672,
+        "return_pct": 2.788,
         "drawdown_pct": 1.718,
-        "orders": 8
+        "orders": 6
       },
       "trades": [],
       "status": "EMERGENCY_LOCK_ACTIVE"
     },
     "Kappa": {
-      "last_candle_utc": "2026-12-27T12:00:00+00:00",
+      "last_candle_utc": "2026-12-27T17:00:00+00:00",
       "parameter": 2,
       "cash_eur": 500.0,
       "units": 0.0,
@@ -199,9 +199,9 @@
         "orders": 6
       },
       "historical_test": {
-        "return_pct": 0.6824,
-        "drawdown_pct": 4.1109,
-        "orders": 3
+        "return_pct": 0.0025,
+        "drawdown_pct": 5.1011,
+        "orders": 4
       },
       "trades": [],
       "status": "EMERGENCY_LOCK_ACTIVE"
