@@ -1,10 +1,11 @@
 {
   "mode": "RESEARCH_ONLY_NO_ORDERS",
-  "source_generated_utc": "2026-12-27T10:31:19.350697+00:00",
+  "source_generated_utc": "2026-12-28T11:55:30.492133+00:00",
   "assets": {
     "BTC": {
       "decision": "NO_TRADE",
       "reasons": [
+        "NONPOSITIVE_NET_RETURN",
         "INSUFFICIENT_BENCHMARK_EDGE"
       ],
       "selected_strategy": "ma_12_48",
@@ -13,6 +14,7 @@
     "ETH": {
       "decision": "NO_TRADE",
       "reasons": [
+        "NONPOSITIVE_NET_RETURN",
         "INSUFFICIENT_BENCHMARK_EDGE"
       ],
       "selected_strategy": "ma_12_48",
@@ -35,29 +37,34 @@
       "note": "Research screening only, never an automatic trading authorization."
     },
     "ADA": {
-      "decision": "RESEARCH_CANDIDATE",
-      "reasons": [],
+      "decision": "NO_TRADE",
+      "reasons": [
+        "NONPOSITIVE_NET_RETURN"
+      ],
       "selected_strategy": "ma_12_48",
       "note": "Research screening only, never an automatic trading authorization."
     },
     "DOGE": {
       "decision": "NO_TRADE",
       "reasons": [
+        "NONPOSITIVE_NET_RETURN",
         "INSUFFICIENT_BENCHMARK_EDGE"
       ],
       "selected_strategy": "ma_12_48",
       "note": "Research screening only, never an automatic trading authorization."
     },
     "DOT": {
-      "decision": "RESEARCH_CANDIDATE",
-      "reasons": [],
+      "decision": "NO_TRADE",
+      "reasons": [
+        "NONPOSITIVE_NET_RETURN"
+      ],
       "selected_strategy": "ma_12_48",
       "note": "Research screening only, never an automatic trading authorization."
     },
     "LINK": {
       "decision": "NO_TRADE",
       "reasons": [
-        "INSUFFICIENT_BENCHMARK_EDGE"
+        "NONPOSITIVE_NET_RETURN"
       ],
       "selected_strategy": "ma_12_48",
       "note": "Research screening only, never an automatic trading authorization."
@@ -73,8 +80,10 @@
       "note": "Research screening only, never an automatic trading authorization."
     },
     "AVAX": {
-      "decision": "RESEARCH_CANDIDATE",
-      "reasons": [],
+      "decision": "NO_TRADE",
+      "reasons": [
+        "NONPOSITIVE_NET_RETURN"
+      ],
       "selected_strategy": "ma_12_48",
       "note": "Research screening only, never an automatic trading authorization."
     }
