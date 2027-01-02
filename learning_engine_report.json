@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2027-01-01T11:29:18.618557+00:00",
+  "generated_utc": "2027-01-02T10:38:10.490016+00:00",
   "mode": "RESEARCH_ONLY_NO_ORDERS",
   "method": "Chronological prequential train; frozen final 20 percent holdout",
   "assets": {
     "BTC": {
       "train_observations": 527,
       "holdout_observations": 143,
-      "holdout_accuracy": 0.5175,
-      "always_down_baseline_accuracy": 0.4825,
-      "holdout_logloss": 0.69673,
+      "holdout_accuracy": 0.5035,
+      "always_down_baseline_accuracy": 0.4965,
+      "holdout_logloss": 0.69918,
       "model": "online_logistic_sgd",
       "feature_names": [
         "return_1",
@@ -18,38 +18,38 @@
         "trend_12_48"
       ],
       "model_weights": [
-        -0.0332402,
-        -0.1116451,
-        0.0072212,
-        0.0549437,
-        -0.0222491
+        -0.0806847,
+        -0.1286952,
+        -0.0038647,
+        0.0531043,
+        -0.0696971
       ],
-      "model_bias": 0.2476008,
+      "model_bias": 0.2245976,
       "test_predictions_sample": [
         {
-          "timestamp": 1798282800,
-          "probability_up": 0.56274,
-          "realized_up": false
-        },
-        {
-          "timestamp": 1798286400,
-          "probability_up": 0.56253,
+          "timestamp": 1798365600,
+          "probability_up": 0.55217,
           "realized_up": true
         },
         {
-          "timestamp": 1798290000,
-          "probability_up": 0.56247,
+          "timestamp": 1798369200,
+          "probability_up": 0.54997,
           "realized_up": false
         },
         {
-          "timestamp": 1798293600,
-          "probability_up": 0.56327,
+          "timestamp": 1798372800,
+          "probability_up": 0.55532,
+          "realized_up": false
+        },
+        {
+          "timestamp": 1798376400,
+          "probability_up": 0.55809,
           "realized_up": true
         },
         {
-          "timestamp": 1798297200,
-          "probability_up": 0.56057,
-          "realized_up": false
+          "timestamp": 1798380000,
+          "probability_up": 0.55418,
+          "realized_up": true
         }
       ],
       "holdout_model_frozen": true,
@@ -58,9 +58,9 @@
     "ETH": {
       "train_observations": 527,
       "holdout_observations": 143,
-      "holdout_accuracy": 0.5105,
-      "always_down_baseline_accuracy": 0.4895,
-      "holdout_logloss": 0.701,
+      "holdout_accuracy": 0.4685,
+      "always_down_baseline_accuracy": 0.5315,
+      "holdout_logloss": 0.71312,
       "model": "online_logistic_sgd",
       "feature_names": [
         "return_1",
@@ -70,37 +70,37 @@
         "trend_12_48"
       ],
       "model_weights": [
-        -0.0509463,
-        -0.1933813,
-        -0.1189677,
-        0.098122,
-        -0.1812335
+        -0.0425823,
+        -0.1619051,
+        -0.1031374,
+        0.070355,
+        -0.177356
       ],
-      "model_bias": 0.307853,
+      "model_bias": 0.2705616,
       "test_predictions_sample": [
         {
-          "timestamp": 1798282800,
-          "probability_up": 0.58094,
-          "realized_up": false
-        },
-        {
-          "timestamp": 1798286400,
-          "probability_up": 0.58025,
+          "timestamp": 1798365600,
+          "probability_up": 0.56212,
           "realized_up": true
         },
         {
-          "timestamp": 1798290000,
-          "probability_up": 0.57942,
+          "timestamp": 1798369200,
+          "probability_up": 0.55946,
           "realized_up": false
         },
         {
-          "timestamp": 1798293600,
-          "probability_up": 0.57925,
+          "timestamp": 1798372800,
+          "probability_up": 0.56292,
           "realized_up": false
         },
         {
-          "timestamp": 1798297200,
-          "probability_up": 0.57582,
+          "timestamp": 1798376400,
+          "probability_up": 0.56755,
+          "realized_up": true
+        },
+        {
+          "timestamp": 1798380000,
+          "probability_up": 0.5651,
           "realized_up": true
         }
       ],
@@ -111,8 +111,8 @@
       "train_observations": 527,
       "holdout_observations": 143,
       "holdout_accuracy": 0.4895,
-      "always_down_baseline_accuracy": 0.5105,
-      "holdout_logloss": 0.69592,
+      "always_down_baseline_accuracy": 0.5175,
+      "holdout_logloss": 0.69469,
       "model": "online_logistic_sgd",
       "feature_names": [
         "return_1",
@@ -122,38 +122,38 @@
         "trend_12_48"
       ],
       "model_weights": [
-        -0.1065766,
-        -0.1560516,
-        -0.0447091,
-        -0.0091376,
-        0.0087486
+        -0.1202641,
+        -0.1802643,
+        -0.0415848,
+        -0.0306132,
+        -0.0014356
       ],
-      "model_bias": 0.1377237,
+      "model_bias": 0.10353,
       "test_predictions_sample": [
         {
-          "timestamp": 1798282800,
-          "probability_up": 0.5365,
-          "realized_up": false
-        },
-        {
-          "timestamp": 1798286400,
-          "probability_up": 0.53535,
+          "timestamp": 1798365600,
+          "probability_up": 0.52281,
           "realized_up": true
         },
         {
-          "timestamp": 1798290000,
-          "probability_up": 0.53062,
+          "timestamp": 1798369200,
+          "probability_up": 0.51817,
           "realized_up": false
         },
         {
-          "timestamp": 1798293600,
-          "probability_up": 0.53721,
+          "timestamp": 1798372800,
+          "probability_up": 0.52711,
+          "realized_up": false
+        },
+        {
+          "timestamp": 1798376400,
+          "probability_up": 0.53328,
           "realized_up": true
         },
         {
-          "timestamp": 1798297200,
-          "probability_up": 0.5315,
-          "realized_up": false
+          "timestamp": 1798380000,
+          "probability_up": 0.52411,
+          "realized_up": true
         }
       ],
       "holdout_model_frozen": true,
@@ -162,9 +162,9 @@
     "SOL": {
       "train_observations": 527,
       "holdout_observations": 143,
-      "holdout_accuracy": 0.4895,
-      "always_down_baseline_accuracy": 0.5105,
-      "holdout_logloss": 0.69649,
+      "holdout_accuracy": 0.4755,
+      "always_down_baseline_accuracy": 0.5245,
+      "holdout_logloss": 0.69882,
       "model": "online_logistic_sgd",
       "feature_names": [
         "return_1",
@@ -174,37 +174,37 @@
         "trend_12_48"
       ],
       "model_weights": [
-        -0.0966801,
-        -0.1237111,
-        -0.066193,
-        0.0893992,
-        -0.1180426
+        -0.131092,
+        -0.1205153,
+        -0.0327277,
+        0.0646602,
+        -0.1136471
       ],
-      "model_bias": 0.14942,
+      "model_bias": 0.1445958,
       "test_predictions_sample": [
         {
-          "timestamp": 1798282800,
-          "probability_up": 0.54865,
-          "realized_up": false
-        },
-        {
-          "timestamp": 1798286400,
-          "probability_up": 0.54766,
+          "timestamp": 1798365600,
+          "probability_up": 0.53751,
           "realized_up": true
         },
         {
-          "timestamp": 1798290000,
-          "probability_up": 0.54366,
+          "timestamp": 1798369200,
+          "probability_up": 0.53279,
           "realized_up": false
         },
         {
-          "timestamp": 1798293600,
-          "probability_up": 0.54731,
+          "timestamp": 1798372800,
+          "probability_up": 0.53763,
           "realized_up": false
         },
         {
-          "timestamp": 1798297200,
-          "probability_up": 0.54467,
+          "timestamp": 1798376400,
+          "probability_up": 0.54215,
+          "realized_up": true
+        },
+        {
+          "timestamp": 1798380000,
+          "probability_up": 0.53508,
           "realized_up": true
         }
       ],
@@ -214,9 +214,9 @@
     "ADA": {
       "train_observations": 527,
       "holdout_observations": 143,
-      "holdout_accuracy": 0.4895,
-      "always_down_baseline_accuracy": 0.4755,
-      "holdout_logloss": 0.6931,
+      "holdout_accuracy": 0.4965,
+      "always_down_baseline_accuracy": 0.5245,
+      "holdout_logloss": 0.69441,
       "model": "online_logistic_sgd",
       "feature_names": [
         "return_1",
@@ -226,38 +226,38 @@
         "trend_12_48"
       ],
       "model_weights": [
-        0.0333349,
-        -0.1157227,
-        -0.0607296,
-        0.0444438,
-        -0.060891
+        -0.0350223,
+        -0.1115865,
+        -0.040074,
+        0.0319464,
+        -0.0505034
       ],
-      "model_bias": -0.0322968,
+      "model_bias": 0.0319325,
       "test_predictions_sample": [
         {
-          "timestamp": 1798282800,
-          "probability_up": 0.5006,
+          "timestamp": 1798365600,
+          "probability_up": 0.50938,
+          "realized_up": true
+        },
+        {
+          "timestamp": 1798369200,
+          "probability_up": 0.50703,
           "realized_up": false
         },
         {
-          "timestamp": 1798286400,
-          "probability_up": 0.50157,
-          "realized_up": true
-        },
-        {
-          "timestamp": 1798290000,
-          "probability_up": 0.50045,
-          "realized_up": true
-        },
-        {
-          "timestamp": 1798293600,
-          "probability_up": 0.4992,
-          "realized_up": true
-        },
-        {
-          "timestamp": 1798297200,
-          "probability_up": 0.49665,
+          "timestamp": 1798372800,
+          "probability_up": 0.51134,
           "realized_up": false
+        },
+        {
+          "timestamp": 1798376400,
+          "probability_up": 0.5161,
+          "realized_up": true
+        },
+        {
+          "timestamp": 1798380000,
+          "probability_up": 0.51318,
+          "realized_up": true
         }
       ],
       "holdout_model_frozen": true,
@@ -266,9 +266,9 @@
     "DOGE": {
       "train_observations": 527,
       "holdout_observations": 143,
-      "holdout_accuracy": 0.4825,
-      "always_down_baseline_accuracy": 0.5175,
-      "holdout_logloss": 0.69899,
+      "holdout_accuracy": 0.4895,
+      "always_down_baseline_accuracy": 0.5105,
+      "holdout_logloss": 0.69496,
       "model": "online_logistic_sgd",
       "feature_names": [
         "return_1",
@@ -278,38 +278,38 @@
         "trend_12_48"
       ],
       "model_weights": [
-        -0.081855,
-        -0.1611689,
-        -0.1288172,
-        0.0486536,
-        -0.1900455
+        -0.1070706,
+        -0.1843843,
+        -0.1358109,
+        0.0636375,
+        -0.1942148
       ],
-      "model_bias": 0.1587307,
+      "model_bias": 0.0988963,
       "test_predictions_sample": [
         {
-          "timestamp": 1798282800,
-          "probability_up": 0.55268,
+          "timestamp": 1798365600,
+          "probability_up": 0.53341,
+          "realized_up": true
+        },
+        {
+          "timestamp": 1798369200,
+          "probability_up": 0.5264,
           "realized_up": false
         },
         {
-          "timestamp": 1798286400,
-          "probability_up": 0.55531,
-          "realized_up": true
-        },
-        {
-          "timestamp": 1798290000,
-          "probability_up": 0.5518,
-          "realized_up": true
-        },
-        {
-          "timestamp": 1798293600,
-          "probability_up": 0.55077,
-          "realized_up": true
-        },
-        {
-          "timestamp": 1798297200,
-          "probability_up": 0.54686,
+          "timestamp": 1798372800,
+          "probability_up": 0.53313,
           "realized_up": false
+        },
+        {
+          "timestamp": 1798376400,
+          "probability_up": 0.54518,
+          "realized_up": true
+        },
+        {
+          "timestamp": 1798380000,
+          "probability_up": 0.53726,
+          "realized_up": true
         }
       ],
       "holdout_model_frozen": true,
@@ -318,9 +318,9 @@
     "DOT": {
       "train_observations": 527,
       "holdout_observations": 143,
-      "holdout_accuracy": 0.5105,
-      "always_down_baseline_accuracy": 0.5105,
-      "holdout_logloss": 0.69223,
+      "holdout_accuracy": 0.5455,
+      "always_down_baseline_accuracy": 0.5455,
+      "holdout_logloss": 0.68863,
       "model": "online_logistic_sgd",
       "feature_names": [
         "return_1",
@@ -330,37 +330,37 @@
         "trend_12_48"
       ],
       "model_weights": [
-        -0.1305577,
-        -0.1418341,
-        -0.1143553,
-        -0.0101541,
-        -0.1037691
+        -0.1154113,
+        -0.1010503,
+        -0.1342913,
+        0.0088718,
+        -0.1531513
       ],
-      "model_bias": -0.1906734,
+      "model_bias": -0.0726171,
       "test_predictions_sample": [
         {
-          "timestamp": 1798282800,
-          "probability_up": 0.47095,
+          "timestamp": 1798365600,
+          "probability_up": 0.48979,
           "realized_up": true
         },
         {
-          "timestamp": 1798286400,
-          "probability_up": 0.47081,
+          "timestamp": 1798369200,
+          "probability_up": 0.4824,
           "realized_up": false
         },
         {
-          "timestamp": 1798290000,
-          "probability_up": 0.46781,
-          "realized_up": true
+          "timestamp": 1798372800,
+          "probability_up": 0.48785,
+          "realized_up": false
         },
         {
-          "timestamp": 1798293600,
-          "probability_up": 0.46072,
-          "realized_up": true
+          "timestamp": 1798376400,
+          "probability_up": 0.49066,
+          "realized_up": false
         },
         {
-          "timestamp": 1798297200,
-          "probability_up": 0.45726,
+          "timestamp": 1798380000,
+          "probability_up": 0.49083,
           "realized_up": true
         }
       ],
@@ -370,9 +370,9 @@
     "LINK": {
       "train_observations": 527,
       "holdout_observations": 143,
-      "holdout_accuracy": 0.4965,
-      "always_down_baseline_accuracy": 0.5455,
-      "holdout_logloss": 0.695,
+      "holdout_accuracy": 0.5524,
+      "always_down_baseline_accuracy": 0.5524,
+      "holdout_logloss": 0.69109,
       "model": "online_logistic_sgd",
       "feature_names": [
         "return_1",
@@ -382,38 +382,38 @@
         "trend_12_48"
       ],
       "model_weights": [
-        -0.1098071,
-        -0.1909891,
-        -0.0598845,
-        0.0692331,
-        -0.0223766
+        -0.1022767,
+        -0.1678409,
+        -0.0374835,
+        0.0358211,
+        -0.0084353
       ],
-      "model_bias": 0.0296288,
+      "model_bias": -0.0644915,
       "test_predictions_sample": [
         {
-          "timestamp": 1798282800,
-          "probability_up": 0.51298,
-          "realized_up": false
-        },
-        {
-          "timestamp": 1798286400,
-          "probability_up": 0.5109,
+          "timestamp": 1798365600,
+          "probability_up": 0.48179,
           "realized_up": true
         },
         {
-          "timestamp": 1798290000,
-          "probability_up": 0.50733,
+          "timestamp": 1798369200,
+          "probability_up": 0.47494,
+          "realized_up": false
+        },
+        {
+          "timestamp": 1798372800,
+          "probability_up": 0.48023,
+          "realized_up": false
+        },
+        {
+          "timestamp": 1798376400,
+          "probability_up": 0.4888,
           "realized_up": true
         },
         {
-          "timestamp": 1798293600,
-          "probability_up": 0.50916,
-          "realized_up": false
-        },
-        {
-          "timestamp": 1798297200,
-          "probability_up": 0.50872,
-          "realized_up": false
+          "timestamp": 1798380000,
+          "probability_up": 0.48355,
+          "realized_up": true
         }
       ],
       "holdout_model_frozen": true,
@@ -422,9 +422,9 @@
     "LTC": {
       "train_observations": 527,
       "holdout_observations": 143,
-      "holdout_accuracy": 0.4615,
-      "always_down_baseline_accuracy": 0.5455,
-      "holdout_logloss": 0.69417,
+      "holdout_accuracy": 0.5035,
+      "always_down_baseline_accuracy": 0.5524,
+      "holdout_logloss": 0.69282,
       "model": "online_logistic_sgd",
       "feature_names": [
         "return_1",
@@ -434,37 +434,37 @@
         "trend_12_48"
       ],
       "model_weights": [
-        -0.0847975,
-        -0.1034346,
-        -0.1451543,
-        0.022449,
-        -0.1067726
+        -0.126934,
+        -0.1359357,
+        -0.1631191,
+        0.0120397,
+        -0.118873
       ],
-      "model_bias": 0.0285719,
+      "model_bias": 0.0128738,
       "test_predictions_sample": [
         {
-          "timestamp": 1798282800,
-          "probability_up": 0.50993,
-          "realized_up": false
-        },
-        {
-          "timestamp": 1798286400,
-          "probability_up": 0.51121,
+          "timestamp": 1798365600,
+          "probability_up": 0.49294,
           "realized_up": true
         },
         {
-          "timestamp": 1798290000,
-          "probability_up": 0.50676,
+          "timestamp": 1798369200,
+          "probability_up": 0.49324,
+          "realized_up": true
+        },
+        {
+          "timestamp": 1798372800,
+          "probability_up": 0.48994,
           "realized_up": false
         },
         {
-          "timestamp": 1798293600,
-          "probability_up": 0.50853,
-          "realized_up": false
+          "timestamp": 1798376400,
+          "probability_up": 0.49563,
+          "realized_up": true
         },
         {
-          "timestamp": 1798297200,
-          "probability_up": 0.51121,
+          "timestamp": 1798380000,
+          "probability_up": 0.49347,
           "realized_up": false
         }
       ],
@@ -474,8 +474,8 @@
     "AVAX": {
       "train_observations": 527,
       "holdout_observations": 143,
-      "holdout_accuracy": 0.4965,
-      "always_down_baseline_accuracy": 0.4965,
+      "holdout_accuracy": 0.5175,
+      "always_down_baseline_accuracy": 0.5245,
       "holdout_logloss": 0.69219,
       "model": "online_logistic_sgd",
       "feature_names": [
@@ -486,38 +486,38 @@
         "trend_12_48"
       ],
       "model_weights": [
-        -0.0766157,
-        -0.1144317,
-        -0.067158,
-        0.0160478,
-        -0.0841028
+        -0.0558868,
+        -0.0887744,
+        -0.0526393,
+        0.0106753,
+        -0.0944145
       ],
-      "model_bias": -0.0747971,
+      "model_bias": -0.0063527,
       "test_predictions_sample": [
         {
-          "timestamp": 1798282800,
-          "probability_up": 0.49365,
+          "timestamp": 1798365600,
+          "probability_up": 0.49967,
+          "realized_up": true
+        },
+        {
+          "timestamp": 1798369200,
+          "probability_up": 0.49647,
           "realized_up": false
         },
         {
-          "timestamp": 1798286400,
-          "probability_up": 0.49419,
-          "realized_up": true
-        },
-        {
-          "timestamp": 1798290000,
-          "probability_up": 0.49289,
-          "realized_up": true
-        },
-        {
-          "timestamp": 1798293600,
-          "probability_up": 0.4919,
-          "realized_up": true
-        },
-        {
-          "timestamp": 1798297200,
-          "probability_up": 0.48887,
+          "timestamp": 1798372800,
+          "probability_up": 0.49952,
           "realized_up": false
+        },
+        {
+          "timestamp": 1798376400,
+          "probability_up": 0.49989,
+          "realized_up": true
+        },
+        {
+          "timestamp": 1798380000,
+          "probability_up": 0.49933,
+          "realized_up": true
         }
       ],
       "holdout_model_frozen": true,
